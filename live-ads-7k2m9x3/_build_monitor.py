@@ -837,6 +837,11 @@ if not nodeliv_section:
 # Overview (Campaigns + Store) | Not running (not launched + paused + barely tested + never delivered + losers).
 import _buyer_tab
 _mb_n, _mb_html = _buyer_tab.build(SP)
+import _jobs_tab
+try:
+    _jobs_html = _jobs_tab.build(SP)
+except Exception as _e:
+    print('jobs board failed:', _e); _jobs_html = ''
 _NR = [("nr-stuck", "&#128679; Not launched", len(stuck), stuck_section),
        ("nr-tested", "&#9208;&#65039; Tested (paused)", len(tested_real), tested_section),
        ("nr-micro", "&#128300; Barely tested", len(tested_micro), micro_section),
@@ -852,7 +857,7 @@ _nr_chips = '<div class="nr-chips">Jump to: ' + "".join(
 _nr_html = _nr_chips + "".join(f'<div class="nr-blk" id="{i}">{c}</div>' for i, l, n, c in _NR)
 TABS = [
     ("buyer",      "&#127919; Media Buyer",      _mb_n,                   _mb_html or running_section),
-    ("winners",    "&#11088; Winners",          len(winners),            (winners_section or '<section class="sec"><p class="note">No current winners at scale.</p></section>') + hof_section),
+    ("winners",    "&#11088; Winners",          len(winners),            _jobs_html + (winners_section or '<section class="sec"><p class="note">No current winners at scale.</p></section>') + hof_section),
     ("compliance", "&#9878;&#65039; Compliance", len(comp_nc),           compliance_section),
     ("overview",   "&#128202; Overview",         None,                    stage_section + campaign_section + store_section),
     ("notrunning", "&#128452;&#65039; Not running", sum(x[2] for x in _NR), _nr_html),

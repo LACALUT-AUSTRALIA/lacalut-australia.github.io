@@ -576,6 +576,10 @@ if __name__ == "__main__":
         except Exception as e:
             print(f'  {_f.__name__} failed (non-fatal, page keeps the old files):', e)
     pull_buyer()
+    try:   # 28/11/2026: Winners by job boards (7d every run, 30/90d every 3h)
+        import _jobs_tab; _jobs_tab.pull_jobs(GRAPH, ACCT, TOK, get_all, SP)
+    except Exception as e:
+        print('  jobs pull failed (non-fatal):', e)
     try:
         pull_bf()
     except Exception as e:
