@@ -1,4 +1,4 @@
-<meta charset="utf-8"><meta name="build-id" content="1795865751"><title>LACALUT Meta Media Buyer</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='m' x1='8' y1='20' x2='56' y2='44' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0' stop-color='%230064E0'/%3E%3Cstop offset='1' stop-color='%2300B2FF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M32 33 C25 21 15 22 13 32 C15 42 25 43 32 31 C39 19 49 22 51 32 C49 42 39 43 32 31 Z' fill='none' stroke='url(%23m)' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"><style>
+<meta charset="utf-8"><meta name="build-id" content="1795866753"><title>LACALUT Meta Media Buyer</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='m' x1='8' y1='20' x2='56' y2='44' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0' stop-color='%230064E0'/%3E%3Cstop offset='1' stop-color='%2300B2FF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M32 33 C25 21 15 22 13 32 C15 42 25 43 32 31 C39 19 49 22 51 32 C49 42 39 43 32 31 Z' fill='none' stroke='url(%23m)' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"><style>
 :root{--bg:#f6f7f9;--card:#fff;--ink:#14181f;--sub:#6b7280;--line:#e6e8ec;--brand:#0B5394;--accent:#1c7ed6;--good:#1a7f45;--goodbg:#e7f6ec;--mid:#8a6d00;--midbg:#fbf3d6;--bad:#a4122b;--badbg:#fbe4e8;--live:#1a7f45;--warn:#b8860b;--stuck:#a4122b;--thbg:#e3edf8;--thtext:#0B5394;}
 @media (prefers-color-scheme:dark){:root{--bg:#0e1116;--card:#171b22;--ink:#e8eaed;--sub:#9aa3af;--line:#262c36;--brand:#6fb3ff;--accent:#4da3ff;--goodbg:#10301d;--midbg:#332b0c;--badbg:#36121b;--thbg:#15233a;--thtext:#8fc1ff;}}
 :root[data-theme=light]{--bg:#f6f7f9;--card:#fff;--ink:#14181f;--sub:#6b7280;--line:#e6e8ec;--goodbg:#e7f6ec;--midbg:#fbf3d6;--badbg:#fbe4e8;--thbg:#e3edf8;--thtext:#0B5394;}
@@ -355,7 +355,7 @@ document.addEventListener('paste',function(e){var it=[].slice.call((e.clipboardD
 <div class="mb-thr" id="mb-thr"></div>
 <button class="mb-reset" id="mb-reset">Reset Setup to the saved defaults</button>
 </details>
-<details class="mb-chg mb-kfold"><summary>&#128202; All campaigns side by side, last 7 days &middot; click to open</summary><div class="kpis mb-kpis" id="mb-kpis"></div></details>
+<details class="mb-chg mb-kfold"><summary>&#128202; All campaigns side by side, last 3 days &middot; click to open</summary><div class="kpis mb-kpis" id="mb-kpis"></div></details>
 <div class="mb-lab" style="margin-top:22px">Every live ad, by ad set</div>
 <div class="mb-chips" id="mb-chips" style="margin-top:0"></div>
 <div class="tablewrap mb-wrap"><table class="mb-table">
@@ -696,8 +696,8 @@ function render(){
     var good=g[0]==='up'?v>=g[1]:v<=g[1],bad=g[0]==='up'?v<g[2]:v>g[2];td.classList.add(good?'mb-g':(bad?'mb-b':'mb-w'));td.title=HL[i]+': '+g[3]})})}
   order.sort(function(x,y){var i=CORD.indexOf(x),j=CORD.indexOf(y);if(i<0)i=1e3+(/^BF #/.test(x)?0:1);if(j<0)j=1e3+(/^BF #/.test(y)?0:1);return i-j||(x<y?-1:x>y?1:0)});LASTORD=order.slice();var body='',cards='',cnt={supervillain:0,villain:0,sidekick:0,civilian:0,hero:0,superhero:0},now=Date.now(),nearL=[],heroL=[],villL=[];
   order.forEach(function(cn){var sets=camps[cn],all=[];Object.keys(sets).forEach(function(k){all=all.concat(sets[k])});
-    var ct={sp:0,rev:0,pc:0};Object.keys(sets).forEach(function(k){var t=(SETS[sets[k][0].sid]||{}).d7||agg(sets[k]);ct.sp+=t.sp;ct.rev+=t.rev;ct.pc+=t.pc});var cr=ct.sp?ct.rev/ct.sp:0;
-    cards+='<div class="kpi"><div class="lbl">'+esc(cn.split(' (')[0])+'</div><div class="val">'+cr.toFixed(2)+'x <span class="mb-chip '+(cr>=S.roasbe?'good':(cr>=1?'warn':'bad'))+'"><i></i>'+(cr>=S.roasbe?'At or above break-even':(cr>=1?'Under break-even '+S.roasbe.toFixed(2):'ROAS under 1.0'))+'</span></div><div class="mb-sub">'+money(ct.sp)+' spend &middot; '+ct.pc+' sales &middot; CPP '+(ct.pc?money(ct.sp/ct.pc):'&mdash;')+' &middot; 7 days</div></div>';
+    var ct={sp:0,rev:0,pc:0},c3={sp:0,rev:0,pc:0};Object.keys(sets).forEach(function(k){var Q=SETS[sets[k][0].sid]||{},t=Q.d7||agg(sets[k]),u=Q.d3||aggk(sets[k],'d3');ct.sp+=t.sp;ct.rev+=t.rev;ct.pc+=t.pc;c3.sp+=u.sp||0;c3.rev+=u.rev||0;c3.pc+=u.pc||0});var cr=ct.sp?ct.rev/ct.sp:0,cr3=c3.sp?c3.rev/c3.sp:0;
+    cards+='<div class="kpi"><div class="lbl">'+esc(cn.split(' (')[0])+'</div><div class="val">'+cr3.toFixed(2)+'x <span class="mb-chip '+(cr3>=S.roasbe?'good':(cr3>=1?'warn':'bad'))+'"><i></i>'+(cr3>=S.roasbe?'At or above break-even':(cr3>=1?'Under break-even '+S.roasbe.toFixed(2):'ROAS under 1.0'))+'</span></div><div class="mb-sub"><b>Last 3 days:</b> '+money(c3.sp)+' spend &middot; '+c3.pc+' sales &middot; CPP '+(c3.pc?money(c3.sp/c3.pc):'&mdash;')+'<br>7 days: ROAS '+cr.toFixed(2)+' &middot; '+money(ct.sp)+'</div></div>';
     var b0=body.length,fn=(/_(TOF|TOM|MOF)_/.exec(cn)||['','x'])[1].toLowerCase();
     body+='<tr class="mb-gap mb-gap-big"><td colspan="'+NC+'"></td></tr><tr class="mb-camp"><td colspan="'+NC+'">'+'<div class="mb-crow"><span class="mb-cn">'+esc(cn)+'</span><span class="mb-ord"><button class="mb-ob" data-o="top" data-c="'+esc(cn)+'" title="Move this campaign to the top of the page">&#9195; Top</button><button class="mb-ob" data-o="up" data-c="'+esc(cn)+'" title="Move this campaign up one place">&#9650;</button><button class="mb-ob" data-o="down" data-c="'+esc(cn)+'" title="Move this campaign down one place">&#9660;</button></span><span class="mb-cm">'+(isR(all[0])?(function(){var m={sp:0,reach:0},t={sp:0,reach:0};Object.keys(sets).forEach(function(k){var Q=SETS[sets[k][0].sid]||{};if(Q.dm){m.sp+=Q.dm.sp;m.reach+=Q.dm.reach}if(Q.d0){t.sp+=Q.d0.sp;t.reach+=Q.d0.reach}});return all.length+' live ads &middot; <b>'+nf(m.reach)+' people reached since launch</b> for '+money(m.sp)+' ('+per1k(m)+' per 1,000) &middot; today: '+nf(t.reach)+' people for '+money(t.sp)})():all.length+' live ads &middot; <b>Last 7 days:</b> '+money(ct.sp)+' spent &middot; '+ct.pc+' sales &middot; ROAS '+rp(cr)+(function(){var n=ncOf(cn,all[0].cid),t0=0;Object.keys(sets).forEach(function(k){var Q=(SETS[sets[k][0].sid]||{}).d0||aggk(sets[k],'d0');t0+=Q.sp||0});if(n===null)return '';return ' &middot; <b title="Shopify orders today from first-time customers whose last click was this campaign. Last click only, so the real number is higher">today: '+n+' new customer'+(n===1?'':'s')+(n?' at '+money(t0/n)+' each':' for '+money(t0))+'</b>'})())+'</span></div><div class="mb-setupw">'+dayLine(sets)+whoOf(cn)+setupOf(sets)+'</div></td></tr>';
     Object.keys(sets).sort(function(x,y){return lossOf(sets[y])-lossOf(sets[x])}).forEach(function(sn){
@@ -6568,14 +6568,14 @@ document.getElementById('mb-reset').addEventListener('click',function(){try{loca
 <td class="c camp"><div>B03 · 08 Nov 26 · TOF</div></td>
 <td class="c sub">PAUSED</td>
 <td class="c sub">built 17d ago</td>
-</tr><tr data-s="b03_tof_nov_bau_herbal_ingredients_bleedwhenyoubrush9herbs_static_ai_text v1 #0 - creative library b03 · 08 nov 26 · tof" data-t="image" data-stage="cold" data-aid="120253138569500229">
-<td class="adtd"><div class="adc"><img class="th" src="thumbs/120253138569500229.jpg" loading="lazy" alt=""><span class="adname">B03_TOF_NOV_BAU_HERBAL_Ingredients_BleedWhenYouBrush9Herbs_Static_AI_Text V1</span></div></td>
+</tr><tr data-s="b03_tof_nov_bau_aktiv_smokers4xgums_static_comic v1 #0 - creative library b03 · 08 nov 26 · tof" data-t="image" data-stage="cold" data-aid="120253138330660229">
+<td class="adtd"><div class="adc"><img class="th" src="thumbs/120253138330660229.jpg" loading="lazy" alt=""><span class="adname">B03_TOF_NOV_BAU_AKTIV_Smokers4xGums_Static_Comic V1</span></div></td>
 <td class="c camp"><div>#0 - Creative Library</div></td>
 <td class="c camp"><div>B03 · 08 Nov 26 · TOF</div></td>
 <td class="c sub">PAUSED</td>
-<td class="c sub">built 17d ago</td>
-</tr><tr data-s="b03_tof_nov_bau_aktiv_smokers4xgums_static_comic v1 #0 - creative library b03 · 08 nov 26 · tof" data-t="image" data-stage="cold" data-aid="120253138330660229">
-<td class="adtd"><div class="adc"><img class="th" src="thumbs/120253138330660229.jpg" loading="lazy" alt=""><span class="adname">B03_TOF_NOV_BAU_AKTIV_Smokers4xGums_Static_Comic V1</span></div></td>
+<td class="c sub">built 18d ago</td>
+</tr><tr data-s="b03_tof_nov_bau_herbal_ingredients_bleedwhenyoubrush9herbs_static_ai_text v1 #0 - creative library b03 · 08 nov 26 · tof" data-t="image" data-stage="cold" data-aid="120253138569500229">
+<td class="adtd"><div class="adc"><img class="th" src="thumbs/120253138569500229.jpg" loading="lazy" alt=""><span class="adname">B03_TOF_NOV_BAU_HERBAL_Ingredients_BleedWhenYouBrush9Herbs_Static_AI_Text V1</span></div></td>
 <td class="c camp"><div>#0 - Creative Library</div></td>
 <td class="c camp"><div>B03 · 08 Nov 26 · TOF</div></td>
 <td class="c sub">PAUSED</td>
@@ -6658,12 +6658,6 @@ document.getElementById('mb-reset').addEventListener('click',function(){try{loca
 <td class="c camp"><div>B03 · 08 Nov 26 · TOF</div></td>
 <td class="c sub">PAUSED</td>
 <td class="c sub">built 19d ago</td>
-</tr><tr data-s="b03_mof_nov_bau_aktiv_demo_puffyredtopinkballoons_education_static_ai_text v1 #0 - creative library b03 · 08 nov 26 · mof" data-t="image" data-stage="mof" data-aid="120253094333400229">
-<td class="adtd"><div class="adc"><img class="th" src="thumbs/120253094333400229.jpg" loading="lazy" alt=""><span class="adname">B03_MOF_NOV_BAU_AKTIV_Demo_PuffyRedToPinkBalloons_Education_Static_AI_Text V1</span></div></td>
-<td class="c camp"><div>#0 - Creative Library</div></td>
-<td class="c camp"><div>B03 · 08 Nov 26 · MOF</div></td>
-<td class="c sub">PAUSED</td>
-<td class="c sub">built 19d ago</td>
 </tr><tr data-s="b03_tof_nov_bau_w&amp;r_demo_coffeemugbrushstripe_problem_static_ai_text v1 #0 - creative library b03 · 08 nov 26 · tof" data-t="image" data-stage="cold" data-aid="120253087528080229">
 <td class="adtd"><div class="adc"><img class="th" src="thumbs/120253087528080229.jpg" loading="lazy" alt=""><span class="adname">B03_TOF_NOV_BAU_W&amp;R_Demo_CoffeeMugBrushStripe_Problem_Static_AI_Text V1</span></div></td>
 <td class="c camp"><div>#0 - Creative Library</div></td>
@@ -6680,6 +6674,12 @@ document.getElementById('mb-reset').addEventListener('click',function(){try{loca
 <td class="adtd"><div class="adc"><img class="th" src="thumbs/120253088954970229.jpg" loading="lazy" alt=""><span class="adname">B03_TOF_NOV_BAU_W&amp;R_Interview_FAQ1DoesWhiteningWork_Education_Static_Founder_Text V1</span></div></td>
 <td class="c camp"><div>#0 - Creative Library</div></td>
 <td class="c camp"><div>B03 · 08 Nov 26 · TOF</div></td>
+<td class="c sub">PAUSED</td>
+<td class="c sub">built 20d ago</td>
+</tr><tr data-s="b03_mof_nov_bau_aktiv_demo_puffyredtopinkballoons_education_static_ai_text v1 #0 - creative library b03 · 08 nov 26 · mof" data-t="image" data-stage="mof" data-aid="120253094333400229">
+<td class="adtd"><div class="adc"><img class="th" src="thumbs/120253094333400229.jpg" loading="lazy" alt=""><span class="adname">B03_MOF_NOV_BAU_AKTIV_Demo_PuffyRedToPinkBalloons_Education_Static_AI_Text V1</span></div></td>
+<td class="c camp"><div>#0 - Creative Library</div></td>
+<td class="c camp"><div>B03 · 08 Nov 26 · MOF</div></td>
 <td class="c sub">PAUSED</td>
 <td class="c sub">built 20d ago</td>
 </tr><tr data-s="b03_tom_nov_bau_aktiv_mythbust_scrubharderbleedinggums_education_static_founder_text v1 #0 - creative library b03 · 08 nov 26 · tom" data-t="image" data-stage="unassigned" data-aid="120253081069180229">
@@ -6868,7 +6868,7 @@ document.getElementById('mb-reset').addEventListener('click',function(){try{loca
 <td class="c camp"><div>#10 MULTI_ASC_TOM_Broad_All Cust Excl (TOF | Scaling)</div><div class="mut">TOF | Scaling | White Dual Action (7.8x)</div></td>
 <td class="c sub"><span class="dot dot-warn"></span>campaign paused</td>
 <td class="c"><span class="vb v-recycle">&#9851; Recycle</span></td>
-<td class="c sub">28/08<span class="mut"> · 91d</span></td>
+<td class="c sub">28/08<span class="mut"> · 92d</span></td>
 <td class="c"><span class="pill pill-good" title="No breach found in ad name or copy (automated scan)">&#9989; Pass</span></td>
 <td class="num d-sp">$1,148</td>
 <td class="num d-rev">$3,097</td>
@@ -7468,7 +7468,7 @@ document.getElementById('mb-reset').addEventListener('click',function(){try{loca
 <td class="c camp"><div>#1 MULTI_ASC_TOF_Broad_Med Excl</div><div class="mut">#1 FLORA_ASC_TOF_Broad_Med Excl</div></td>
 <td class="c sub"><span class="dot dot-warn"></span>adset paused</td>
 <td class="c"><span class="vb v-recycle">&#9851; Recycle</span></td>
-<td class="c sub">09/11<span class="mut"> · 18d</span></td>
+<td class="c sub">09/11<span class="mut"> · 19d</span></td>
 <td class="c"><span class="pill pill-good" title="No breach found in ad name or copy (automated scan)">&#9989; Pass</span></td>
 <td class="num d-sp">$141</td>
 <td class="num d-rev">$240</td>
@@ -7513,7 +7513,7 @@ document.getElementById('mb-reset').addEventListener('click',function(){try{loca
 <td class="c camp"><div>#10 MULTI_ASC_TOM_Broad_All Cust Excl (TOF | Scaling)</div><div class="mut">TOF | Scaling | White 6-Month Journey (5.6x)</div></td>
 <td class="c sub"><span class="dot dot-warn"></span>paused</td>
 <td class="c"><span class="vb v-recycle">&#9851; Recycle</span></td>
-<td class="c sub">28/08<span class="mut"> · 91d</span></td>
+<td class="c sub">28/08<span class="mut"> · 92d</span></td>
 <td class="c"><span class="pill pill-good" title="No breach found in ad name or copy (automated scan)">&#9989; Pass</span></td>
 <td class="num d-sp">$899</td>
 <td class="num d-rev">$1,497</td>
@@ -7603,7 +7603,7 @@ document.getElementById('mb-reset').addEventListener('click',function(){try{loca
 <td class="c camp"><div>#1 MULTI_ASC_TOF_Broad_Med Excl</div><div class="mut">#1 FLORA_ASC_TOF_Broad_Med Excl</div></td>
 <td class="c sub"><span class="dot dot-warn"></span>adset paused</td>
 <td class="c"><span class="vb v-recycle">&#9851; Recycle</span></td>
-<td class="c sub">09/11<span class="mut"> · 18d</span></td>
+<td class="c sub">09/11<span class="mut"> · 19d</span></td>
 <td class="c"><span class="pill pill-good" title="No breach found in ad name or copy (automated scan)">&#9989; Pass</span></td>
 <td class="num d-sp">$92</td>
 <td class="num d-rev">$147</td>
@@ -9178,7 +9178,7 @@ document.getElementById('mb-reset').addEventListener('click',function(){try{loca
 <td class="c camp"><div>#10 MULTI_ASC_TOM_Broad_All Cust Excl (TOF | Scaling)</div><div class="mut">TOF | Scaling | 3-SKU Chooser (7.4x)</div></td>
 <td class="c sub"><span class="dot dot-warn"></span>paused</td>
 <td class="c"><span class="vb v-recycle">&#9851; Recycle</span></td>
-<td class="c sub">28/08<span class="mut"> · 91d</span></td>
+<td class="c sub">28/08<span class="mut"> · 92d</span></td>
 <td class="c"><span class="pill pill-bad" title="Copy breach: bleeding gums = therapeutic">&#9888; Breach</span></td>
 <td class="num d-sp">$954</td>
 <td class="num d-rev">$1,831</td>
@@ -10070,7 +10070,7 @@ document.getElementById('mb-reset').addEventListener('click',function(){try{loca
 <td class="c camp"><div>#1 MULTI_ASC_TOF_Broad_Med Excl</div><div class="mut">#1 WHITE_ASC_TOF_Broad_Med Excl</div></td>
 <td class="c sub"><span class="dot dot-warn"></span>adset paused</td>
 <td class="c"><span class="mut">&mdash;</span></td>
-<td class="c sub">09/11<span class="mut"> · 18d</span></td>
+<td class="c sub">09/11<span class="mut"> · 19d</span></td>
 <td class="c"><span class="pill pill-good" title="No breach found in ad name or copy (automated scan)">&#9989; Pass</span></td>
 <td class="num d-sp">$27</td>
 <td class="num d-rev"><span class="mut">—</span></td>
@@ -10670,7 +10670,7 @@ document.getElementById('mb-reset').addEventListener('click',function(){try{loca
 <td class="c camp"><div>#1 MULTI_ASC_TOF_Broad_Med Excl</div><div class="mut">#1 FLORA_ASC_TOF_Broad_Med Excl</div></td>
 <td class="c sub"><span class="dot dot-warn"></span>adset paused</td>
 <td class="c"><span class="mut">&mdash;</span></td>
-<td class="c sub">09/11<span class="mut"> · 18d</span></td>
+<td class="c sub">09/11<span class="mut"> · 19d</span></td>
 <td class="c"><span class="pill pill-good" title="No breach found in ad name or copy (automated scan)">&#9989; Pass</span></td>
 <td class="num d-sp">$1.17</td>
 <td class="num d-rev"><span class="mut">—</span></td>
@@ -10790,7 +10790,7 @@ document.getElementById('mb-reset').addEventListener('click',function(){try{loca
 <td class="c camp"><div>#1 MULTI_ASC_TOF_Broad_Med Excl</div><div class="mut">#1 WHITE_ASC_TOF_Broad_Med Excl</div></td>
 <td class="c sub"><span class="dot dot-warn"></span>paused</td>
 <td class="c"><span class="mut">&mdash;</span></td>
-<td class="c sub">09/11<span class="mut"> · 18d</span></td>
+<td class="c sub">09/11<span class="mut"> · 19d</span></td>
 <td class="c"><span class="pill pill-good" title="No breach found in ad name or copy (automated scan)">&#9989; Pass</span></td>
 <td class="num d-sp">$0.52</td>
 <td class="num d-rev"><span class="mut">—</span></td>
@@ -11735,7 +11735,7 @@ document.getElementById('mb-reset').addEventListener('click',function(){try{loca
 <td class="c camp"><div>#1 MULTI_ASC_TOF_Broad_Med Excl</div><div class="mut">#1 HERBAL_ASC_TOF_Broad_Med Excl</div></td>
 <td class="c sub"><span class="dot dot-warn"></span>adset paused</td>
 <td class="c"><span class="mut">&mdash;</span></td>
-<td class="c sub">09/11<span class="mut"> · 18d</span></td>
+<td class="c sub">09/11<span class="mut"> · 19d</span></td>
 <td class="c"><span class="pill pill-bad" title="Copy breach: bleeding gums = therapeutic">&#9888; Breach</span></td>
 <td class="num d-sp">$26</td>
 <td class="num d-rev"><span class="mut">—</span></td>
@@ -11855,7 +11855,7 @@ document.getElementById('mb-reset').addEventListener('click',function(){try{loca
 <td class="c camp"><div>#1 MULTI_ASC_TOF_Broad_Med Excl</div><div class="mut">#1 SENS_ASC_TOF_Broad_Med Excl</div></td>
 <td class="c sub"><span class="dot dot-warn"></span>adset paused</td>
 <td class="c"><span class="mut">&mdash;</span></td>
-<td class="c sub">09/11<span class="mut"> · 18d</span></td>
+<td class="c sub">09/11<span class="mut"> · 19d</span></td>
 <td class="c"><span class="pill pill-bad" title="Copy breach: before/after result">&#9888; Breach</span></td>
 <td class="num d-sp">$13</td>
 <td class="num d-rev"><span class="mut">—</span></td>
@@ -11885,7 +11885,7 @@ document.getElementById('mb-reset').addEventListener('click',function(){try{loca
 <td class="c camp"><div>#1 MULTI_ASC_TOF_Broad_Med Excl</div><div class="mut">#1 WHITE_ASC_TOF_Broad_Med Excl</div></td>
 <td class="c sub"><span class="dot dot-warn"></span>adset paused</td>
 <td class="c"><span class="mut">&mdash;</span></td>
-<td class="c sub">09/11<span class="mut"> · 18d</span></td>
+<td class="c sub">09/11<span class="mut"> · 19d</span></td>
 <td class="c"><span class="pill pill-bad" title="Copy breach: before/after result">&#9888; Breach</span></td>
 <td class="num d-sp">$12</td>
 <td class="num d-rev"><span class="mut">—</span></td>
@@ -12035,7 +12035,7 @@ document.getElementById('mb-reset').addEventListener('click',function(){try{loca
 <td class="c camp"><div>#1 MULTI_ASC_TOF_Broad_Med Excl</div><div class="mut">#1 AKTIV_ASC_TOF_Broad_Med Excl</div></td>
 <td class="c sub"><span class="dot dot-warn"></span>adset paused</td>
 <td class="c"><span class="mut">&mdash;</span></td>
-<td class="c sub">09/11<span class="mut"> · 18d</span></td>
+<td class="c sub">09/11<span class="mut"> · 19d</span></td>
 <td class="c"><span class="pill pill-bad" title="Copy breach: bleeding gums = therapeutic; before/after result">&#9888; Breach</span></td>
 <td class="num d-sp">$5.27</td>
 <td class="num d-rev"><span class="mut">—</span></td>
@@ -13659,7 +13659,7 @@ document.getElementById('mb-reset').addEventListener('click',function(){try{loca
 <td class="c camp"><div>#10 MULTI_ASC_TOM_Broad_All Cust Excl (TOF | Scaling)</div><div class="mut">TOF | Scaling | White Mercedes 15c (4.6x)</div></td>
 <td class="c sub"><span class="dot dot-stuck"></span>paused</td>
 <td class="c"><span class="vb v-dead">&#9904; Dead</span></td>
-<td class="c sub">28/08<span class="mut"> · 91d</span></td>
+<td class="c sub">28/08<span class="mut"> · 92d</span></td>
 <td class="c"><span class="pill pill-good" title="No breach found in ad name or copy (automated scan)">&#9989; Pass</span></td>
 <td class="num d-sp">$706</td>
 <td class="num d-rev">$333</td>
@@ -14154,7 +14154,7 @@ document.getElementById('mb-reset').addEventListener('click',function(){try{loca
 <td class="c camp"><div>#1 MULTI_ASC_TOF_Broad_Med Excl</div><div class="mut">#1 SENS_ASC_TOF_Broad_Med Excl</div></td>
 <td class="c sub"><span class="dot dot-stuck"></span>adset paused</td>
 <td class="c"><span class="vb v-dead">&#9904; Dead</span></td>
-<td class="c sub">09/11<span class="mut"> · 18d</span></td>
+<td class="c sub">09/11<span class="mut"> · 19d</span></td>
 <td class="c"><span class="pill pill-good" title="No breach found in ad name or copy (automated scan)">&#9989; Pass</span></td>
 <td class="num d-sp">$183</td>
 <td class="num d-rev">$60</td>
