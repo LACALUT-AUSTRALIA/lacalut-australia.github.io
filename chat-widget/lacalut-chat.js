@@ -332,12 +332,12 @@
     ] };
 
   // SHO 26/11/2026 REAL scarcity (Quan): window.__lacBf = {claimed, cap, h1} comes from the theme, which reads the
-  // real Shopify count (updated every 15 min). Lucy only says "an hour ago" when the real number dropped by 10+ in the last hour.
+  // real Shopify count (updated every 15 min). Lucy only says "an hour ago" when the real number dropped by 30+ in the last hour (Quan 29/11: was 10+, a small drop reads weakly).
   function bfOpener() {
     var o = { id: BF_OPENER.id, q: BF_OPENER.q, buttons: BF_OPENER.buttons };
     try {
       var b = window.__lacBf, f = function (x) { return Number(x).toLocaleString('en-AU'); };
-      if (b && b.cap > 0 && b.h1 !== null && b.h1 !== undefined && b.claimed - b.h1 >= 10 && b.cap - b.claimed > 0) {
+      if (b && b.cap > 0 && b.h1 !== null && b.h1 !== undefined && b.claimed - b.h1 >= 30 && b.cap - b.claimed > 0) {
         o.q = "🔥 An hour ago there were " + f(b.cap - b.h1) + " of our free tubes & brushes left. Now there are only " + f(b.cap - b.claimed) + ". Want to grab yours before they're gone?";
       }
     } catch (e) {}
