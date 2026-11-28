@@ -106,7 +106,13 @@ def pull_daily():
            f"&limit=500&fields={fields}&access_token={urllib.parse.quote(TOK)}")
     out = {}
     n = 0
-    for r in get_all(url):
+    # 28/11/2026 (Quan): Meta's last_90d stops at yesterday, so "Today" in the Date range bar showed $0. Add today's rows.
+    url_today = url.replace("date_preset=last_90d", "date_preset=today")
+    try:
+        rows_today = get_all(url_today)
+    except Exception as e:
+        print("  today rows skipped:", e); rows_today = []
+    for r in list(get_all(url)) + list(rows_today):
         sp = float(r.get("spend") or 0)
         pc = int(pick(r.get("actions"), PURCH))
         rv = pick(r.get("action_values"), PURCH)
