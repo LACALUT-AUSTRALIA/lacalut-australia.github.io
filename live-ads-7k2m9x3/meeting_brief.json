@@ -1,0 +1,40 @@
+{
+ "updated": "03/12/2026",
+ "sections": [
+  {"icon": "🎯", "title": "Our position (say this first)", "tone": "good", "points": [
+    "We want to go back to the Feb–May way: one broad campaign, a few ads, slow scaling.",
+    "Start small. Raise budgets about +20% only on proven winners. Protect MER.",
+    "From Sep to Nov we went too big too fast and cost per sale went up 4x."]},
+  {"icon": "🟢", "title": "Feb–May: what worked", "tone": "good", "points": [
+    "ONE campaign: #6 MAIN | TOF. Broad, no customer exclusions, cost cap.",
+    "About 38 ads in 3 months. Only 13 ads spent over $500.",
+    "Spend per day: Feb $45 → Mar $164 → Apr $396 → May $1,315. ROAS held 3.0 → 4.7.",
+    "Cost per sale $9–12."]},
+  {"icon": "🔴", "title": "Sep–Nov: what went wrong", "tone": "bad", "points": [
+    "June: top ads edited and hit health-claim problems. #6 switched off and lost its learning.",
+    "Sep: #6 restarted cold and pushed from $1,451 (Aug) to $44,870 in one month. ROAS 4.09 → 1.48.",
+    "Oct: new campaign types. #7 Germany's Investment (detailed targeting) plus 4 creative-testing campaigns. 10 campaigns competing.",
+    "Nov: EE BAU #1, #2, #3 (exclude past customers) plus 6 BF sale campaigns. 15 campaigns spent money.",
+    "Ads that spent money: Aug 152, Sep 187, Nov 285. Cost per sale now about $43."]},
+  {"icon": "📊", "title": "Right now (last 7 days to 02/12)", "tone": "mid", "points": [
+    "Winner: #7 (no exclusions) ROAS 2.98 on $7,063. Includes the 2 old #6 Seniors ads (ROAS 4.29 and 18.9).",
+    "BF past-buyer campaigns worked: BF #5 ROAS 2.82, BF #4 ROAS 2.48.",
+    "EE BAU #2 (excludes customers) ROAS 0.66 on $1,523. EE BAU #3 ROAS 0.76 on $808.",
+    "EE BAU #1 TOF: Min ROAS 1.75 bid. Spent only $21 in 7 days, 0 sales, all ad sets Learning limited.",
+    "BF new-people campaigns lost: BF #3 ROAS 0.46, BF #0 Hype 0.37, BF #1 and #2 about 1.15.",
+    "Pattern: campaigns that exclude past buyers lose money. Campaigns that include them make money.",
+    "Since Cyber Monday (1–2 Dec): $1,887 spent at ROAS 1.15. Normal dip after a sale.",
+    "Last 30 days: frequency 9.05 and CPM $29.5 (was $13.5 in Apr–May)."]},
+  {"icon": "🗣️", "title": "Raise with the media buyer", "tone": "brand", "points": [
+    "Exclusions: drop the customer exclusions on #2 and #3.",
+    "#1 TOF: change Min ROAS 1.75 to a cost cap or lowest cost. It is not delivering.",
+    "One main campaign: rebuild #6 as a fresh copy (broad, no exclusions, cost cap).",
+    "Spend level after BF: our plan is about $600 a day, then +20% steps on winners only.",
+    "New ads: how many a week, launched as ONE batch so learning restarts once.",
+    "Frequency: how to bring 9 back down."]},
+  {"icon": "🚀", "title": "What is coming", "tone": "brand", "points": [
+    "A batch of review ads: one real buying reason per ad, from real customer reviews.",
+    "All built paused in B05, then launched together in one new ad set.",
+    "The old winning ads made health claims, so they stay off. New ads are cosmetic-only."]}
+ ]
+}

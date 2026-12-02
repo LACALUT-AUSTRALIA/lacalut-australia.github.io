@@ -461,7 +461,10 @@ def stage_card(s):
             f'<div class="strow"><span class="stroas {cls}">{ro:.2f}x</span><span class="stx">ROAS 90d</span></div>'
             f'<div class="stsub">${d["sp"]:,.0f} spent &middot; {d["win"]} winner{"" if d["win"]==1 else "s"} &middot; {d["n"]} ads</div></div>')
 
+import _meeting_brief
+MEETING_HTML = _meeting_brief.render()
 stage_section = (f'''
+{MEETING_HTML}
 <section class="sec">
 <h2>By funnel stage <span class="count">{sum(1 for s in STAGES if stage_stats[s]["n"])}</span></h2>
 <p class="note">Every delivering ad grouped by the audience temperature it ran to (read from campaign + ad set names). Use the <b>Stage</b> filter in the bar above to drill any section to one stage.</p>
