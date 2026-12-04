@@ -176,6 +176,7 @@ CSS = """
 .mb-table .adtd{min-width:230px;max-width:300px}
 #mb .mb-th{width:64px;height:64px;min-width:64px;border-radius:10px;border:1px solid var(--bd);cursor:zoom-in}
 #mb .adname{font-weight:500;font-size:13px;line-height:1.4;color:var(--tx)}
+@media (min-width:1100px){#mb .mb-table tbody td{font-size:15.5px}#mb .mb-table thead th{font-size:13.5px}#mb .adname{font-size:15px}#mb .pill{font-size:14px}.mbv{font-size:13.5px}.mb-st small{font-size:13px}.mb-st b,.mb-sname{font-size:16.5px}.mb-cm{font-size:14.5px}#mb .note{font-size:14px}.mb-reach,.mb-near{font-size:13px}}
 .mb-reach{display:block;margin-top:6px;font-size:12px;font-weight:600;color:#364fc7;background:#edf2ff;border-radius:6px;padding:4px 8px;line-height:1.5}
 .mb-near{display:block;width:fit-content;margin-top:6px;font-size:11.5px;font-weight:600;color:var(--wtx);background:var(--wbg);border-radius:6px;padding:2px 8px}
 .mbv{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap;cursor:help}
