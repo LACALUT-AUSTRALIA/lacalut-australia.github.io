@@ -10,7 +10,7 @@ SP = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, SP)
 import _refresh_bar
 
-ORIGIN = "https://lacalut-australia.github.io"
+ORIGINS = ("https://lacalut-australia.github.io", "https://meta.lacalut.com.au")  # 07/12: Quan opens the page at meta.lacalut.com.au
 PS1, LOCK, LOG = (os.path.join(SP, n) for n in ("_auto_refresh.ps1", "_auto_refresh.lock", "_auto_refresh.log"))
 proc = None
 
@@ -39,7 +39,9 @@ class H(BaseHTTPRequestHandler):
 
     def _send(self, code, body=None):
         self.send_response(code)
-        self.send_header("Access-Control-Allow-Origin", ORIGIN)
+        o = self.headers.get("Origin")
+        self.send_header("Access-Control-Allow-Origin", o if o in ORIGINS else ORIGINS[0])
+        self.send_header("Vary", "Origin")
         self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
         self.send_header("Access-Control-Allow-Headers", "X-Refresh-Token")
         self.send_header("Access-Control-Allow-Private-Network", "true")
@@ -52,7 +54,7 @@ class H(BaseHTTPRequestHandler):
         self.wfile.write(data)
 
     def _allowed(self):
-        return (self.headers.get("Origin") == ORIGIN
+        return (self.headers.get("Origin") in ORIGINS
                 and self.headers.get("X-Refresh-Token") == _refresh_bar.token(SP))
 
     def do_OPTIONS(self):

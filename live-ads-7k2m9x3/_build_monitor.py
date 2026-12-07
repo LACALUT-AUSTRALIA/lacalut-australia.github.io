@@ -871,7 +871,7 @@ if os.path.exists(os.path.join(SP, "_concepts_tab_LIVE.txt")) or os.environ.get(
     try:
         import _concepts_tab
         _cx_n, _cx_html = _concepts_tab.build(SP)
-        TABS.append(("concepts", "&#128161; New ad concepts", _cx_n, _cx_html))
+        TABS.insert(1, ("concepts", "&#128161; New ad concepts", _cx_n, _cx_html))  # 2nd tab so it is on screen on a phone
     except Exception as _e:
         print('concepts tab failed:', _e)
 TABS = [t for t in TABS if t[3]]
