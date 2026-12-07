@@ -1351,6 +1351,13 @@ wf.forEach(function(b){{b.addEventListener('click',function(){{
 <footer>LACALUT Australia &middot; Smartek Labs &middot; data: Meta Ads (act_2157906551266386) &middot; {len(ads)} ads scanned &middot; thumbnails are Meta CDN links and refresh with each rebuild</footer>
 </div>"""
 
+# 07/12/2026 (Quan): new page look (section bands, top bar). Draft until _theme_LIVE.txt exists.
+try:
+    import _theme
+    if _theme.on(SP):
+        html_body = _theme.apply(html_body)
+except Exception as _e:
+    print('theme skipped:', _e)
 if os.environ.get("MON_OUT"):  # preview build: write one named file, leave the live page alone
     open(os.path.join(SP, os.environ["MON_OUT"]), "w", encoding="utf-8").write(html_body)
     print("written preview:", os.environ["MON_OUT"]); raise SystemExit(0)

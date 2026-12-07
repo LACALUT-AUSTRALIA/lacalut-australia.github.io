@@ -1,4 +1,4 @@
-<meta charset="utf-8"><meta name="build-id" content="1796627065"><title>LACALUT Meta Media Buyer</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='m' x1='8' y1='20' x2='56' y2='44' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0' stop-color='%230064E0'/%3E%3Cstop offset='1' stop-color='%2300B2FF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M32 33 C25 21 15 22 13 32 C15 42 25 43 32 31 C39 19 49 22 51 32 C49 42 39 43 32 31 Z' fill='none' stroke='url(%23m)' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"><style>
+<meta charset="utf-8"><meta name="build-id" content="1796627609"><title>LACALUT Meta Media Buyer</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='m' x1='8' y1='20' x2='56' y2='44' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0' stop-color='%230064E0'/%3E%3Cstop offset='1' stop-color='%2300B2FF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M32 33 C25 21 15 22 13 32 C15 42 25 43 32 31 C39 19 49 22 51 32 C49 42 39 43 32 31 Z' fill='none' stroke='url(%23m)' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"><style>
 :root{--bg:#f6f7f9;--card:#fff;--ink:#14181f;--sub:#6b7280;--line:#e6e8ec;--brand:#0B5394;--accent:#1c7ed6;--good:#1a7f45;--goodbg:#e7f6ec;--mid:#8a6d00;--midbg:#fbf3d6;--bad:#a4122b;--badbg:#fbe4e8;--live:#1a7f45;--warn:#b8860b;--stuck:#a4122b;--thbg:#e3edf8;--thtext:#0B5394;}
 @media (prefers-color-scheme:dark){:root{--bg:#0e1116;--card:#171b22;--ink:#e8eaed;--sub:#9aa3af;--line:#262c36;--brand:#6fb3ff;--accent:#4da3ff;--goodbg:#10301d;--midbg:#332b0c;--badbg:#36121b;--thbg:#15233a;--thtext:#8fc1ff;}}
 :root[data-theme=light]{--bg:#f6f7f9;--card:#fff;--ink:#14181f;--sub:#6b7280;--line:#e6e8ec;--goodbg:#e7f6ec;--midbg:#fbf3d6;--badbg:#fbe4e8;--thbg:#e3edf8;--thtext:#0B5394;}
@@ -143,7 +143,7 @@ table.rollup{min-width:720px}
 @media(max-width:620px){.wgrid{grid-template-columns:1fr}.wcard{grid-template-columns:1fr}.wmedia{aspect-ratio:16/10}.wloc div{grid-template-columns:1fr}.wmetrics{margin-left:0;flex-basis:100%}}
 </style>
 <div class="wrap">
-<header>
+<div class="appbar"><header>
 <h1>LACALUT <span class="sw">Meta Media Buyer</span></h1>
 <div class="stamp">Refreshes by itself every 30 minutes &middot; press <b>Refresh now</b> for live numbers &middot; Running tab: ROAS 7d = current</div>
 </header>
@@ -197,6 +197,7 @@ setInterval(function(){if(busy||document.hidden)return;pagePulled().then(functio
 })();
 </script>
 
+</div>
 <div class="fbar">
 <button id="isbtn" type="button" title="Find an ad by pasting a screenshot">&#128269; Find by image</button>
 <input id="fq" type="search" placeholder="Search ads, campaigns, ad sets&hellip;">
@@ -206,7 +207,7 @@ setInterval(function(){if(busy||document.hidden)return;pagePulled().then(functio
 <span class="fcount" id="fn"></span>
 </div>
 
-<div class="cards">
+<section class="sx sx-acct"><header class="sx-h"><h3>&#127758; Whole account</h3><p>Every ad in the account, live and paused. The date range changes these 6 numbers.</p></header><div class="sx-b"><div class="cards">
 <div class="kpi"><div class="lbl">Running (active)</div><div class="val">17</div></div>
 <div class="kpi"><div class="lbl">Built, not launched</div><div class="val bad">167</div></div>
 <div class="kpi"><div class="lbl" id="kl-sp">Spend (7d)</div><div class="val" id="kv-sp">$8,980</div></div>
@@ -306,7 +307,7 @@ document.addEventListener('paste',function(e){var it=[].slice.call((e.clipboardD
 .dr-hide{display:none!important}
 </style>
 
-<div class="tabpane" data-pane="buyer"><section class="sec" id="mb">
+</div></section><div class="tabpane" data-pane="buyer"><section class="sec" id="mb">
 <h2>&#127919; Media Buyer &mdash; every live ad <span class="count">17</span></h2>
 <p class="note">Meta data pulled 07/12/2026 05:00 PM (this PC's time). Numbers are the last 7 days unless the column name says otherwise. View only: nothing on this page changes an ad. Hover a column name to see what it means.</p>
 <div id="mb-old"></div>
@@ -327,9 +328,9 @@ document.addEventListener('paste',function(e){var it=[].slice.call((e.clipboardD
 <p><b>Profit (7d)</b> = sales value x 49% gross margin, minus ad spend. A rough guide.</p>
 <p><b>Villain</b> pause &middot; <b>Supervillain</b> pause now &middot; <b>Sidekick</b> keep and watch &middot; <b>Hero</b> keep &middot; <b>Superhero</b> keep and give more budget &middot; <b>Civilian</b> too early to tell (under $150 spent).</p>
 </div></details>
-<div class="mb-hero" id="mb-hero"></div>
-<div class="mb-merrow"><div class="mb-banner" id="mb-banner"></div><div class="mb-days" id="mb-days"></div></div>
-<div class="mb-today" id="mb-today"></div>
+<section class="sx sx-health"><header class="sx-h"><h3>&#129658; Health today</h3><p>Live ads only: new customers, MER, spend, sales and ROAS.</p></header><div class="sx-b"><div class="mb-hero" id="mb-hero"></div>
+</div></section><section class="sx sx-money"><header class="sx-h"><h3>&#128176; Money: is ad spend too high?</h3><p>MER = ad spend as a share of all sales. Lower is better.</p></header><div class="sx-b"><div class="mb-merrow"><div class="mb-banner" id="mb-banner"></div><div class="mb-days" id="mb-days"></div></div>
+</div></section><section class="sx sx-tools"><header class="sx-h"><h3>&#128221; Changes and settings</h3><p>What changed in the last 24 hours, targets, and all campaigns side by side.</p></header><div class="sx-b"><div class="mb-today" id="mb-today"></div>
 <details class="mb-setup">
 <summary>Setup: targets and class rules</summary>
 <div class="mb-sgrid">
@@ -356,7 +357,7 @@ document.addEventListener('paste',function(e){var it=[].slice.call((e.clipboardD
 <button class="mb-reset" id="mb-reset">Reset Setup to the saved defaults</button>
 </details>
 <details class="mb-chg mb-kfold"><summary>&#128202; All campaigns side by side &middot; click to open</summary><div class="mb-cwbar"><span>Show:</span><button data-w="d0">Today</button><button data-w="d1">Yesterday</button><button data-w="d3">3 days</button><button data-w="d7">7 days</button><small>3 days = best for decisions in a sale. Today = early warning only (sales report late)</small></div><div class="kpis mb-kpis" id="mb-kpis" data-w="d3"></div></details>
-<div class="mb-lab" style="margin-top:22px">Every live ad, by ad set</div>
+</div></section><section class="sx sx-ads"><header class="sx-h"><h3>&#128227; Every live ad, by ad set</h3><p>Grouped by campaign, then ad set. Scroll inside the table.</p></header><div class="sx-b"><!--ads-band-->
 <div class="mb-chips" id="mb-chips" style="margin-top:0"></div>
 <div class="tablewrap mb-wrap"><table class="mb-table">
 <thead><tr><th>Ad</th><th title="Our own classes, set in Setup. Villain and Supervillain = pause. Hero and Superhero are never paused. These are not the EE labels.">Class</th>
@@ -369,7 +370,7 @@ document.addEventListener('paste',function(e){var it=[].slice.call((e.clipboardD
 <th title="Cost per add to cart (spend / adds to cart), last 7 days">$ / cart</th><th title="Add to carts / landing page views">Add to cart</th><th title="Purchases / adds to cart: how many carts turn into a sale">Cart &rarr; buy</th>
 <th title="Checkouts started / landing page views">Checkout</th>
 <th>Days live</th><th>Landing page</th><th></th></tr></thead>
-<tbody id="mb-body"></tbody></table></div>
+<tbody id="mb-body"></tbody></table></div></div></section>
 </section>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
@@ -6497,7 +6498,7 @@ document.getElementById('cx-copy').addEventListener('click',function(){
 <td class="c camp"><div>#0 - Creative Library</div></td>
 <td class="c camp"><div>B04 · 14 Nov 26 · TOM</div></td>
 <td class="c sub">PAUSED</td>
-<td class="c sub">built 14d ago</td>
+<td class="c sub">built 15d ago</td>
 </tr><tr data-s="bf26_tom_nov_bfcm_multi_offer_grandtheftoral_offer_static_founder_text v1 #0 - creative library black friday 2026 · hype" data-t="image" data-stage="unassigned" data-aid="120253342952540229">
 <td class="adtd"><div class="adc"><img class="th" src="https://external.fbne7-1.fna.fbcdn.net/emg1/v/t13/8033962855027318235?_nc_oc=AdpfG2juw7V7YPrUGzK3O0fRbjgUnWSoHMyzSRntgSYhPEbQWCtoenEhLvjzz7igCZo&amp;url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKSjZc9yxmd5DjA-hAOYkwa8zz3uPjwGI75HIJ_CgAl2Lr-kWqJTBGTn2uCiJBDK3xoxtpbV5X2O107NQhxhNcOy6NLtpjXszYN40TxCvxnYXSC3Ra1-92uWOlnIX0gJOP-YB7ONpwxKk0sB3-xdin1&amp;fb_obo=1&amp;utld=facebook.com&amp;_nc_sid=58080a&amp;_nc_ht=external.fbne7-1.fna.fbcdn.net&amp;stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&amp;ccb=18-1&amp;_nc_gid=5SEEbh39J1QjUZmaXKEydA&amp;edm=AOgd6ZUEAAAA&amp;_nc_zt=3&amp;_nc_tpa=Q5bMBQKIxHTl2kuwHUlFENnqL0pUUonn-F8ioN9QhmNxZaO2xTmSlLo_VB-x9-S-SaFWPfjbsw5liCb6wQ&amp;_nc_enc=UxoSL557I7f9imLyApjAVH9zMJHLWMpa8Q9hRJf5VqtlruVbLahQoiUASLz-pqT4F8ivBvz2MmK6c7fsJKtHjmW3bWl4fjIdY-sI2JjhYNLr8Y0&amp;oh=06_Q3_GAetWsnztCk4ZWVt8VJVnnG3e-8H6u1w6SVVSLcaQ6yXR&amp;oe=6B17FD1E" loading="lazy" alt=""><span class="adname">BF26_TOM_NOV_BFCM_MULTI_Offer_GrandTheftOral_Offer_Static_Founder_Text V1</span></div></td>
 <td class="c camp"><div>#0 - Creative Library</div></td>
@@ -6987,7 +6988,7 @@ document.getElementById('cx-copy').addEventListener('click',function(){
 <td class="c camp"><div>BF #4 SALE · BOF · Past buyers, daily reach (BF26)</div><div class="mut">BF #4.2 BOF · Multi Stock Up</div></td>
 <td class="c sub"><span class="dot dot-warn"></span>paused</td>
 <td class="c"><span class="vb v-recycle">&#9851; Recycle</span></td>
-<td class="c sub">27/11<span class="mut"> · 9d</span></td>
+<td class="c sub">27/11<span class="mut"> · 10d</span></td>
 <td class="c"><span class="pill pill-good" title="No breach found in ad name or copy (automated scan)">&#9989; Pass</span></td>
 <td class="num d-sp">$677</td>
 <td class="num d-rev">$1,377</td>
@@ -7452,7 +7453,7 @@ document.getElementById('cx-copy').addEventListener('click',function(){
 <td class="c camp"><div>#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)</div><div class="mut">Flora / Bad Breath</div></td>
 <td class="c sub"><span class="dot dot-warn"></span>paused</td>
 <td class="c"><span class="vb v-recycle">&#9851; Recycle</span></td>
-<td class="c sub">01/06<span class="mut"> · 188d</span></td>
+<td class="c sub">01/06<span class="mut"> · 189d</span></td>
 <td class="c"><span class="pill pill-good" title="No breach found in ad name or copy (automated scan)">&#9989; Pass</span></td>
 <td class="num d-sp">$982</td>
 <td class="num d-rev">$1,579</td>
@@ -10879,7 +10880,7 @@ document.getElementById('cx-copy').addEventListener('click',function(){
 <td class="c camp"><div>BF #1 SALE · TOM · Everyone except past buyers (BF26)</div><div class="mut">BF #1.5 TOM · Sensitive Grandkids</div></td>
 <td class="c sub"><span class="dot dot-warn"></span>paused</td>
 <td class="c"><span class="mut">&mdash;</span></td>
-<td class="c sub">27/11<span class="mut"> · 9d</span></td>
+<td class="c sub">27/11<span class="mut"> · 10d</span></td>
 <td class="c"><span class="pill pill-good" title="No breach found in ad name or copy (automated scan)">&#9989; Pass</span></td>
 <td class="num d-sp">$1.75</td>
 <td class="num d-rev"><span class="mut">—</span></td>
@@ -12274,7 +12275,7 @@ document.getElementById('cx-copy').addEventListener('click',function(){
 <td class="c camp"><div>BF #2 SALE · MOF · Warm, never bought (BF26)</div><div class="mut">BF #2.13 MOF · Aktiv Seniors Chat</div></td>
 <td class="c sub"><span class="dot dot-warn"></span>paused</td>
 <td class="c"><span class="mut">&mdash;</span></td>
-<td class="c sub">27/11<span class="mut"> · 9d</span></td>
+<td class="c sub">27/11<span class="mut"> · 10d</span></td>
 <td class="c"><span class="pill pill-bad" title="Copy breach: bleeding gums = therapeutic">&#9888; Breach</span></td>
 <td class="num d-sp">$20</td>
 <td class="num d-rev"><span class="mut">—</span></td>
@@ -14381,11 +14382,6 @@ document.getElementById('cx-copy').addEventListener('click',function(){
 <td class="c camp"><div>#0 - Creative Library</div><div class="mut">B03 · 08 Nov 26 · TOM</div></td>
 <td class="c sub">PAUSED</td>
 <td class="c sub">built 07/11</td>
-</tr><tr data-s="oct_100yrs_multi_editorial_rangestandnewslp_proof_static_founder_text v1 #1 multi_asc_tof_broad_med excl #1 herbal_asc_tof_broad_med excl" data-t="image" data-stage="cold" data-aid="120253031677720229">
-<td class="adtd"><div class="adc"><img class="th th-sm" src="thumbs/120253031677720229.jpg" loading="lazy" alt=""><span class="adname">OCT_100YRS_MULTI_Editorial_RangeStandNewsLP_Proof_Static_Founder_Text V1</span></div></td>
-<td class="c camp"><div>#1 MULTI_ASC_TOF_Broad_Med Excl</div><div class="mut">#1 HERBAL_ASC_TOF_Broad_Med Excl</div></td>
-<td class="c sub">PAUSED</td>
-<td class="c sub">built 05/11</td>
 </tr><tr data-s="b00_tof_img - 9 herbs. 1 tube #1 multi_asc_tof_broad_med excl #1 herbal_asc_tof_broad_med excl" data-t="image" data-stage="cold" data-aid="120253051352750229">
 <td class="adtd"><div class="adc"><img class="th th-sm" src="thumbs/120253051352750229.jpg" loading="lazy" alt=""><span class="adname">B00_TOF_IMG - 9 Herbs. 1 Tube</span></div></td>
 <td class="c camp"><div>#1 MULTI_ASC_TOF_Broad_Med Excl</div><div class="mut">#1 HERBAL_ASC_TOF_Broad_Med Excl</div></td>
@@ -14551,6 +14547,11 @@ document.getElementById('cx-copy').addEventListener('click',function(){
 <td class="c camp"><div>#0 - Creative Library</div><div class="mut">B00 · OLD ADS · MOF</div></td>
 <td class="c sub">PAUSED</td>
 <td class="c sub">built 06/11</td>
+</tr><tr data-s="oct_100yrs_multi_editorial_rangestandnewslp_proof_static_founder_text v1 #1 multi_asc_tof_broad_med excl #1 herbal_asc_tof_broad_med excl" data-t="image" data-stage="cold" data-aid="120253031677720229">
+<td class="adtd"><div class="adc"><img class="th th-sm" src="thumbs/120253031677720229.jpg" loading="lazy" alt=""><span class="adname">OCT_100YRS_MULTI_Editorial_RangeStandNewsLP_Proof_Static_Founder_Text V1</span></div></td>
+<td class="c camp"><div>#1 MULTI_ASC_TOF_Broad_Med Excl</div><div class="mut">#1 HERBAL_ASC_TOF_Broad_Med Excl</div></td>
+<td class="c sub">PAUSED</td>
+<td class="c sub">built 05/11</td>
 </tr><tr data-s="herbal_berlinherald_img_whynaturaltoothpastedoesnothing_pdp_v1_151026 #12 multi_asc_tom_broad_no excl (quancreativetesting_allproducts_abo_acq_aus_041026) quantesting_aktivherbal_aus_broad_all_2064_mf_igmetaplc_051026" data-t="image" data-stage="cold" data-aid="120252594558100229">
 <td class="adtd"><div class="adc"><img class="th th-sm" src="thumbs/120252594558100229.jpg" loading="lazy" alt=""><span class="adname">HERBAL_BerlinHerald_IMG_WhyNaturalToothpasteDoesNothing_PDP_V1_151026</span></div></td>
 <td class="c camp"><div>#12 MULTI_ASC_TOM_Broad_No Excl (QuanCreativeTesting_AllProducts_ABO_Acq_Aus_041026)</div><div class="mut">QuanTesting_AKTIVHerbal_Aus_Broad_All_2064_MF_IGMetaPlc_051026</div></td>
@@ -15973,7 +15974,7 @@ document.getElementById('cx-copy').addEventListener('click',function(){
 <td class="c camp"><div>#12 MULTI_ASC_TOM_Broad_No Excl (QuanCreativeTesting_AllProducts_ABO_Acq_Aus_041026)</div><div class="mut">QuanTesting_Flora_Aus_Broad_All_2064_MF_IGMetaPlc_041026</div></td>
 <td class="c sub"><span class="dot dot-stuck"></span>paused</td>
 <td class="c"><span class="vb v-dead">&#9904; Dead</span></td>
-<td class="c sub">12/10<span class="mut"> · 55d</span></td>
+<td class="c sub">12/10<span class="mut"> · 56d</span></td>
 <td class="c"><span class="pill pill-good" title="No breach found in ad name or copy (automated scan)">&#9989; Pass</span></td>
 <td class="num d-sp">$108</td>
 <td class="num d-rev"><span class="mut">—</span></td>
@@ -16829,4 +16830,90 @@ setInterval(chk,5*60*1000);
 </script>
 <style>#newdata{position:fixed;bottom:18px;right:18px;background:#0B5394;color:#fff;font-weight:700;font-size:13px;padding:10px 16px;border-radius:999px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:99}</style>
 <footer>LACALUT Australia &middot; Smartek Labs &middot; data: Meta Ads (act_2157906551266386) &middot; 946 ads scanned &middot; thumbnails are Meta CDN links and refresh with each rebuild</footer>
-</div>
+</div><style id="theme-0712">
+:root{--navy:#0a2540;--navy2:#123a63;--h-acct:#475569;--h-health:#0b5fd6;--h-money:#0e8a5f;--h-tools:#7c3aed;--h-ads:#c2410c;--top:112px}
+body{background:color-mix(in oklab,var(--brand) 4%,var(--bg))}
+::selection{background:color-mix(in oklab,var(--brand) 28%,transparent)}
+:focus-visible{outline:3px solid color-mix(in oklab,var(--brand) 60%,transparent);outline-offset:2px}
+.wrap{padding-top:0}
+
+/* ── top bar: brand + refresh + tabs, always on screen ── */
+.appbar{position:sticky;top:0;z-index:20;background:var(--navy);box-shadow:0 0 0 100vmax var(--navy);clip-path:inset(0 -100vmax 0);padding:14px 0 12px;margin:0 0 18px}
+.appbar header{margin:0 0 12px;align-items:center;gap:10px 16px}
+.appbar header .hd-l{display:flex;flex-direction:column;gap:2px;min-width:0}
+.appbar header #rfbar{margin:0;flex-wrap:wrap;min-width:0}
+.appbar #rfage{white-space:normal}
+.appbar h1{color:#fff;font-size:21px;letter-spacing:-.02em}
+.appbar h1 .sw{color:#8ec5ff}
+.appbar .stamp{color:#b9cbe0;font-size:12.5px}
+.appbar .stamp b{color:#fff}
+.appbar .tabs{position:static;background:none;padding:0;margin:0;overflow:visible;flex-wrap:wrap;gap:8px;align-items:center}
+.appbar #rfbar{flex-wrap:wrap;margin-right:10px}
+.appbar .tabbtn{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.16);color:#dbe7f5;font-size:13.5px;padding:8px 13px;transition:background .15s ease-out}
+.appbar .tabbtn:hover{background:rgba(255,255,255,.18)}
+.appbar .tabbtn[aria-pressed=true]{background:#fff;border-color:#fff;color:var(--navy);box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.appbar .tabbtn .tcount{background:rgba(255,255,255,.16);color:#fff}
+.appbar .tabbtn[aria-pressed=true] .tcount{background:#e3edf8;color:var(--navy)}
+.appbar .tabbtn.tb-bad .tcount{background:#fbd5dc;color:#8f1027}
+.appbar .tabbtn.tb-bad[aria-pressed=true] .tcount{background:#fbd5dc;color:#8f1027}
+
+/* ── section bands ── */
+.sx{--h:var(--brand);margin:0 0 22px;border:1px solid color-mix(in oklab,var(--h) 26%,var(--line));border-radius:18px;background:color-mix(in oklab,var(--h) 5%,var(--bg));box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -16px color-mix(in oklab,var(--h) 45%,transparent)}
+.sx-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:flex-start;margin:0;gap:4px 14px;padding:13px 20px;border-radius:17px 17px 0 0;background:color-mix(in oklab,var(--h) 15%,var(--card));border-bottom:1px solid color-mix(in oklab,var(--h) 26%,var(--line))}
+.sx-h h3{margin:0;font-size:18px;font-weight:800;letter-spacing:-.02em;color:color-mix(in oklab,var(--h) 72%,var(--ink))}
+.sx-h p{margin:0;font-size:13.5px;color:color-mix(in oklab,var(--h) 38%,var(--ink))}
+.sx-b{padding:16px 18px 18px}
+.sx-b>*:last-child{margin-bottom:0}
+.sx-acct{--h:var(--h-acct)}.sx-health{--h:var(--h-health)}.sx-money{--h:var(--h-money)}.sx-tools{--h:var(--h-tools)}.sx-ads{--h:var(--h-ads)}
+
+/* find bar: one tidy row, no longer stuck over the page */
+.fbar{position:static;display:grid;grid-template-columns:auto minmax(180px,1fr) auto auto auto auto;gap:10px;margin:0 0 18px;padding:12px 14px;background:var(--card);border-radius:16px;box-shadow:0 1px 2px rgba(16,24,40,.05)}
+.fbar input,.fbar select{min-width:0;max-width:100%;height:40px}
+.fbar #fc{max-width:260px}
+@media (max-width:900px){.fbar{grid-template-columns:auto 1fr 1fr}.fbar #fq{grid-column:2/-1}.fbar #fc{max-width:none}}
+@media (max-width:560px){.fbar{grid-template-columns:1fr 1fr}.fbar #isbtn,.fbar #fq{grid-column:1/-1}}
+
+/* whole-account band: date range first, then the 6 tiles it controls */
+.sx-acct .sx-b{display:flex;flex-direction:column}
+.sx-acct .drbar{order:-1;margin:0 0 14px;border-radius:12px;padding:10px 14px}
+.sx-acct .drbar input[type=date],.sx-acct .drbar button{font-size:13px;padding:6px 10px;border-radius:8px}
+.sx-acct .cards{margin:0;gap:10px;grid-template-columns:repeat(6,minmax(0,1fr))}
+@media (max-width:1000px){.sx-acct .cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:520px){.sx-acct .cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sx-acct .kpi{padding:12px 14px;border-radius:12px;box-shadow:0 1px 2px rgba(16,24,40,.05)}
+.sx-acct .kpi .lbl{font-size:11.5px;letter-spacing:.04em;font-weight:600}
+.sx-acct .kpi .val{font-size:24px;font-variant-numeric:tabular-nums}
+
+/* Media Buyer tab */
+#mb>h2{position:static;margin:4px 0 2px;padding:0;min-height:0;font-size:22px;background:none}
+#mb>.note{margin:2px 0 14px;font-size:13.5px}
+#mb .mb-gloss{margin:0 0 20px}
+#mb .sx .mb-hero{margin:0}
+#mb .mb-hero .mb-h{border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06),0 6px 16px -12px rgba(11,95,214,.45)}
+#mb .sx .mb-merrow{margin:0}
+#mb .mb-banner{border-width:2px;font-size:19px;font-weight:800;padding:18px 20px 18px 50px}
+#mb .mb-banner:before{left:22px;top:26px}
+#mb .mb-banner small{font-size:13.5px;color:inherit;opacity:.9}
+#mb .mb-banner.down{background:var(--bbg);border-color:color-mix(in oklab,var(--b) 55%,var(--bbg));color:var(--btx)}
+#mb .mb-banner.up{background:var(--gbg);border-color:color-mix(in oklab,var(--g) 55%,var(--gbg));color:var(--gtx)}
+#mb .mb-banner.hold{background:var(--wbg);border-color:color-mix(in oklab,var(--w) 55%,var(--wbg));color:var(--wtx)}
+#mb .sx-tools .sx-b{display:flex;flex-direction:column;gap:10px}
+#mb .sx-tools .mb-today,#mb .sx-tools .mb-setup,#mb .sx-tools .mb-chg{margin:0}
+#mb .sx-ads .mb-chips{margin:0 0 12px}
+#mb .sx-ads .tsearch{margin:0 0 8px}
+
+/* other tabs: section titles become headed bands too */
+section.sec:not(#mb)>h2{position:static;top:auto;background:color-mix(in oklab,var(--brand) 12%,var(--card));border:1px solid color-mix(in oklab,var(--brand) 24%,var(--line));border-radius:14px;padding:12px 18px;margin:26px 0 8px;font-size:18px;font-weight:800;letter-spacing:-.02em;color:color-mix(in oklab,var(--brand) 70%,var(--ink))}
+thead th{top:var(--top)}
+thead tr.colfilters th{top:calc(var(--top) + 40px)}
+#mb .mb-table thead th{top:0}
+
+/* concepts tab keeps its own page: hide the account band and the find bar there */
+.wrap:has(>.tabpane[data-pane=concepts]:not([hidden]))>.sx-acct,.wrap:has(>.tabpane[data-pane=concepts]:not([hidden]))>.fbar{display:none}
+footer{margin-top:44px;padding:18px 0 6px;border-top:1px solid var(--line)}
+</style><script>(function(){var b=document.querySelector('.appbar');if(!b)return;
+var hd=b.querySelector('header'),nav=b.querySelector('.tabs'),rf=document.getElementById('rfbar');
+if(hd&&rf){var l=document.createElement('div');l.className='hd-l';while(hd.firstChild)l.appendChild(hd.firstChild);hd.appendChild(l);hd.appendChild(rf)}
+// only the tabs row stays on screen: the brand row scrolls away
+function f(){var up=nav?Math.max(0,nav.offsetTop-10):0;b.style.top=(-up)+'px';document.documentElement.style.setProperty('--top',(b.offsetHeight-up)+'px')}
+f();if(window.ResizeObserver)new ResizeObserver(f).observe(b);else addEventListener('resize',f)})();</script>
