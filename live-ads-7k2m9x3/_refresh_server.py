@@ -3,7 +3,7 @@
 # (same job the Task Scheduler runs every 30 minutes). GET /status says if it is still running.
 # Only the live ads page (lacalut-australia.github.io) holding the shared token may call it.
 # Free: Meta API reads only. Started at logon by the "LACALUT Live Ads Refresh Helper" task.
-import json, os, subprocess, sys, time
+import json, os, re, subprocess, sys, time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 SP = os.path.dirname(os.path.abspath(__file__))
@@ -67,6 +67,27 @@ class H(BaseHTTPRequestHandler):
         global proc
         if not self._allowed():
             return self._send(403)
+        if self.path == "/concepts":  # 07/12/2026: answers from the "New ad concepts" tab (newest answer per concept wins)
+            try:
+                n = int(self.headers.get("Content-Length") or 0)
+                if n > 200000:
+                    return self._send(413)
+                items = json.loads(self.rfile.read(n).decode("utf-8"))
+                p = os.path.join(SP, "concepts_answers.json")
+                try:
+                    cur = json.load(open(p, encoding="utf-8"))
+                except Exception:
+                    cur = {}
+                for it in (items if isinstance(items, list) else [items]):
+                    i, d, ts = str(it.get("id", "")), it.get("decision", ""), int(it.get("ts") or 0)
+                    if not re.fullmatch(r"b\d\d-\d\d", i) or d not in ("", "yes", "change", "no"):
+                        continue
+                    if ts >= int((cur.get(i) or {}).get("ts") or 0):
+                        cur[i] = {"decision": d, "note": str(it.get("note") or "")[:2000], "ts": ts}
+                json.dump(cur, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+                return self._send(200, {"saved": len(cur)})
+            except Exception:
+                return self._send(400)
         if self.path != "/refresh":
             return self._send(404)
         if not running():

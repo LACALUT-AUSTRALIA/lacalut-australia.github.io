@@ -865,6 +865,15 @@ TABS = [
     ("overview",   "&#128202; Overview",         None,                    stage_section + campaign_section + store_section),
     ("notrunning", "&#128452;&#65039; Not running", sum(x[2] for x in _NR), _nr_html),
 ]
+# 07/12/2026 (Quan): the B05 "20 New Ad Concepts" page lives here as its own tab. Draft until Quan has seen the
+# picture: shown only when _concepts_tab_LIVE.txt exists (or CONCEPTS_PREVIEW=1 for a local preview build).
+if os.path.exists(os.path.join(SP, "_concepts_tab_LIVE.txt")) or os.environ.get("CONCEPTS_PREVIEW"):
+    try:
+        import _concepts_tab
+        _cx_n, _cx_html = _concepts_tab.build(SP)
+        TABS.append(("concepts", "&#128161; New ad concepts", _cx_n, _cx_html))
+    except Exception as _e:
+        print('concepts tab failed:', _e)
 TABS = [t for t in TABS if t[3]]
 tab_btns = "".join(
     f'<button class="tabbtn{" tb-bad" if tid == "compliance" else ""}" data-tab="{tid}" aria-pressed="{"true" if i == 0 else "false"}">{lbl}'
@@ -1342,6 +1351,9 @@ wf.forEach(function(b){{b.addEventListener('click',function(){{
 <footer>LACALUT Australia &middot; Smartek Labs &middot; data: Meta Ads (act_2157906551266386) &middot; {len(ads)} ads scanned &middot; thumbnails are Meta CDN links and refresh with each rebuild</footer>
 </div>"""
 
+if os.environ.get("MON_OUT"):  # preview build: write one named file, leave the live page alone
+    open(os.path.join(SP, os.environ["MON_OUT"]), "w", encoding="utf-8").write(html_body)
+    print("written preview:", os.environ["MON_OUT"]); raise SystemExit(0)
 open(os.path.join(SP, "monitor.html"), "w", encoding="utf-8").write(html_body)
 open(os.path.join(SP, "index.html"), "w", encoding="utf-8").write(html_body)
 print("written: monitor.html + index.html")
