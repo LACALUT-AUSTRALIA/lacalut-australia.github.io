@@ -1,1 +1,1 @@
-{"d": "2026-12-12", "pulled": "12/12/2026 10:34 AM", "new": {"orders": 7, "sales": 439}, "ret": {"orders": 7, "sales": 530}, "camps": {"GermanysInvestment_AllProd_ABO_Acq_Aus_041026": {"new": 2, "ret": 0}, "120252862570390229": {"new": 2, "ret": 1}}}
+{"d": "2026-12-12", "pulled": "12/12/2026 11:03 AM", "new": {"orders": 8, "sales": 512}, "ret": {"orders": 8, "sales": 579}, "camps": {"GermanysInvestment_AllProd_ABO_Acq_Aus_041026": {"new": 2, "ret": 0}, "120252862570390229": {"new": 2, "ret": 1}, "#1 MULTI_ASC_TOF_Broad_Med Excl": {"new": 0, "ret": 1}}}
