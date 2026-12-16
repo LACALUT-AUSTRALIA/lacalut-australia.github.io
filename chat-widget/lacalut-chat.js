@@ -273,10 +273,10 @@
         { label: 'Crocodile 🐊', reply: "Nope — the garden snail 🐌 Around 14,000 tiny teeth! You get 32 for life, which is excellent news for your toothpaste budget 😄" },
         { label: 'A snail?!', reply: "You beauty — correct 🏆 Up to 14,000 microscopic teeth on a snail. Your 32 suddenly feel very manageable, right? 😄" },
       ] },
-    { id: 'quiznarwhal', q: '🦄 True or false: the narwhal’s famous horn is actually a TOOTH?',
+    { id: 'quizunicorn', q: '🦄 True or false: the “unicorn of the sea” has a horn that is really a TOOTH?',
       buttons: [
-        { label: 'True', reply: "Correct 🏆 That 3-metre 'unicorn horn' is one giant spiral tooth 🦄 Imagine the toothbrush. Yours are easier — two minutes, twice a day 😄" },
-        { label: 'False', reply: "It's true! The narwhal's horn is one enormous spiral tooth — up to 3 metres long 🦄 Suddenly flossing doesn't seem so hard, does it? 😄" },
+        { label: 'True', reply: "Correct 🏆 The 'unicorn of the sea' is a whale, and its long horn is one giant tooth 🦄 Yours are much easier to brush: two minutes, twice a day 😄" },
+        { label: 'False', reply: "It's true! The 'unicorn of the sea' is a whale, and its long horn is one giant tooth 🦄 Yours are much easier to brush: two minutes, twice a day 😄" },
       ] },
     { id: 'quizwashington', q: '🪵 Were George Washington’s famous dentures really made of wood?',
       buttons: [
