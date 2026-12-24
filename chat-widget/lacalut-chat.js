@@ -413,7 +413,7 @@
       transition: opacity 0.25s; min-height: 20px;
     }
     .lc-teaser-q.lc-fade { opacity: 0; }
-    .lc-teaser-meta { font-size: 12.5px; color: #9ca3af; margin-top: 4px; }
+    .lc-teaser-meta { font-size: 12.5px; color: #9ca3af; margin-top: 8px; }
     .lc-teaser-meta b { color: #6b7280; font-weight: 600; }
     .lc-teaser-x {
       position: absolute; top: -9px; left: -9px;
@@ -423,7 +423,8 @@
       box-shadow: 0 2px 6px rgba(0,0,0,0.12);
     }
     .lc-teaser-x:hover { color: #374151; }
-    .lc-teaser-btns { display: flex; gap: 7px; margin-top: 9px; justify-content: flex-end; flex-wrap: wrap; }
+    .lc-teaser-btns { display: flex; gap: 7px; margin-top: 9px; justify-content: flex-start; flex-wrap: wrap; }
+    .lc-teaser-btns:empty { display: none; }
     .lc-teaser-btn {
       background: var(--lc, #111111); color: #fff; border: none; border-radius: 16px;
       padding: 8px 15px; font-size: 13.5px; font-weight: 700; cursor: pointer;
@@ -816,10 +817,10 @@
         '<img class="lc-teaser-ava" src="' + agentAvatar() + '" alt="" />' +
         '<div class="lc-teaser-content">' +
           '<div class="lc-teaser-q" id="lc-teaser-q"></div>' +
+          '<div class="lc-teaser-btns" id="lc-teaser-btns"></div>' +
           '<div class="lc-teaser-meta"><b>' + agentName() + '</b> · now</div>' +
         '</div>' +
-      '</div>' +
-      '<div class="lc-teaser-btns" id="lc-teaser-btns"></div>';
+      '</div>';
 
     document.getElementById('lc-teaser') && document.getElementById('lc-teaser').remove();
     document.body.appendChild(teaser);
