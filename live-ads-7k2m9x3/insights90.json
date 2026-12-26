@@ -7,20 +7,20 @@
   "campaign_id": "120240387155430229",
   "campaign_name": "BOF | Retargeting",
   "account_id": "act_2157906551266386",
-  "impressions": 135795,
-  "clicks": 1371,
-  "spend": 2602.68,
-  "ctr": 1.00961,
-  "cpc": 1.898381,
-  "cpm": 19.166243,
-  "reach": 27515,
-  "conversions": 81,
-  "conversion_value": 3449.71,
-  "purchase_conversions": 63,
-  "purchase_conversion_value": 3449.71,
-  "roas": 1.3254453102186978,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 132200,
+  "clicks": 1337,
+  "spend": 2548.4,
+  "ctr": 1.011346,
+  "cpc": 1.906058,
+  "cpm": 19.276853,
+  "reach": 27367,
+  "conversions": 77,
+  "conversion_value": 3332.36,
+  "purchase_conversions": 60,
+  "purchase_conversion_value": 3332.36,
+  "roas": 1.307628315805996,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120242230217670229",
@@ -42,8 +42,8 @@
   "purchase_conversions": 59,
   "purchase_conversion_value": 2570.38,
   "roas": 2.749687095497385,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120244706626530229",
@@ -53,20 +53,20 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 6215,
-  "clicks": 96,
-  "spend": 140.34,
-  "ctr": 1.54465,
-  "cpc": 1.461875,
-  "cpm": 22.580853,
-  "reach": 5284,
-  "conversions": 5,
-  "conversion_value": 189.21,
-  "purchase_conversions": 5,
-  "purchase_conversion_value": 189.21,
-  "roas": 1.3482257374946558,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 1086,
+  "clicks": 16,
+  "spend": 28.45,
+  "ctr": 1.473297,
+  "cpc": 1.778125,
+  "cpm": 26.197053,
+  "reach": 1051,
+  "conversions": 2,
+  "conversion_value": 95.4,
+  "purchase_conversions": 2,
+  "purchase_conversion_value": 95.4,
+  "roas": 3.3532513181019334,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120244717430770229",
@@ -76,38 +76,20 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 78584,
-  "clicks": 1028,
-  "spend": 1699.78,
-  "ctr": 1.308154,
-  "cpc": 1.653482,
-  "cpm": 21.630103,
-  "reach": 53286,
-  "conversions": 27,
-  "conversion_value": 1324.44,
-  "purchase_conversions": 27,
-  "purchase_conversion_value": 1324.44,
-  "roas": 0.7791831884126181,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
- },
- {
-  "ad_id": "120246004085520229",
-  "ad_name": "VID - Aktiv Toothpaste TV Spot",
-  "adset_id": "120245973238020229",
-  "adset_name": "Aktiv - Original",
-  "campaign_id": "120241478653830229",
-  "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
-  "account_id": "act_2157906551266386",
-  "impressions": 0,
-  "clicks": 0,
-  "spend": 0,
-  "ctr": 0,
-  "cpc": 0,
-  "cpm": 0,
-  "reach": 0,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 61372,
+  "clicks": 812,
+  "spend": 1348.25,
+  "ctr": 1.323079,
+  "cpc": 1.660406,
+  "cpm": 21.968487,
+  "reach": 43563,
+  "conversions": 18,
+  "conversion_value": 834.87,
+  "purchase_conversions": 18,
+  "purchase_conversion_value": 834.87,
+  "roas": 0.6192249211941405,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120246024212290229",
@@ -129,8 +111,8 @@
   "purchase_conversions": 9,
   "purchase_conversion_value": 403.75,
   "roas": 1.711820571525481,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120246026981540229",
@@ -152,8 +134,8 @@
   "purchase_conversions": 15,
   "purchase_conversion_value": 803.2,
   "roas": 2.1663609882403714,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120246046599190229",
@@ -163,20 +145,20 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 3089,
-  "clicks": 77,
-  "spend": 158.05,
-  "ctr": 2.492716,
-  "cpc": 2.052597,
-  "cpm": 51.165426,
-  "reach": 2462,
-  "conversions": 8,
-  "conversion_value": 527.54,
-  "purchase_conversions": 8,
-  "purchase_conversion_value": 527.54,
-  "roas": 3.3378044922492878,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 308,
+  "clicks": 7,
+  "spend": 21.12,
+  "ctr": 2.272727,
+  "cpc": 3.017143,
+  "cpm": 68.571429,
+  "reach": 299,
+  "conversions": 3,
+  "conversion_value": 231.49,
+  "purchase_conversions": 3,
+  "purchase_conversion_value": 231.49,
+  "roas": 10.960700757575758,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120246989855570229",
@@ -197,8 +179,8 @@
   "conversion_value": 125.59,
   "purchase_conversions": 2,
   "purchase_conversion_value": 125.59,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120247827146710229",
@@ -208,20 +190,20 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 1513,
-  "clicks": 10,
-  "spend": 34.59,
-  "ctr": 0.660939,
-  "cpc": 3.459,
-  "cpm": 22.861864,
-  "reach": 1021,
+  "impressions": 1449,
+  "clicks": 9,
+  "spend": 32.62,
+  "ctr": 0.621118,
+  "cpc": 3.624444,
+  "cpm": 22.512077,
+  "reach": 993,
   "conversions": 1,
   "conversion_value": 40.15,
   "purchase_conversions": 1,
   "purchase_conversion_value": 40.15,
-  "roas": 1.1607400982943046,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "roas": 1.2308399754751687,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120247827504070229",
@@ -231,20 +213,15 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 1321,
-  "clicks": 22,
-  "spend": 36.67,
-  "ctr": 1.665405,
-  "cpc": 1.666818,
-  "cpm": 27.759273,
-  "reach": 1133,
-  "conversions": 1,
-  "conversion_value": 12.25,
-  "purchase_conversions": 1,
-  "purchase_conversion_value": 12.25,
-  "roas": 0.33406053995091356,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 217,
+  "clicks": 4,
+  "spend": 7.15,
+  "ctr": 1.843318,
+  "cpc": 1.7875,
+  "cpm": 32.949309,
+  "reach": 203,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120250330619130229",
@@ -254,15 +231,15 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 662,
+  "impressions": 613,
   "clicks": 2,
-  "spend": 5.64,
-  "ctr": 0.302115,
-  "cpc": 2.82,
-  "cpm": 8.519637,
-  "reach": 419,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "spend": 5.38,
+  "ctr": 0.326264,
+  "cpc": 2.69,
+  "cpm": 8.776509,
+  "reach": 393,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120251614185810229",
@@ -272,15 +249,15 @@
   "campaign_id": "120251614132820229",
   "campaign_name": "#14 AKTIV_NASC_MOF_Split Mid_All Cust Excl (BOF | Back In Stock)",
   "account_id": "act_2157906551266386",
-  "impressions": 3550,
-  "clicks": 38,
-  "spend": 74.26,
-  "ctr": 1.070423,
-  "cpc": 1.954211,
-  "cpm": 20.91831,
-  "reach": 2125,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 2419,
+  "clicks": 28,
+  "spend": 50.54,
+  "ctr": 1.157503,
+  "cpc": 1.805,
+  "cpm": 20.892931,
+  "reach": 1554,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120251746372870229",
@@ -290,20 +267,15 @@
   "campaign_id": "120240387155430229",
   "campaign_name": "BOF | Retargeting",
   "account_id": "act_2157906551266386",
-  "impressions": 4411,
-  "clicks": 134,
-  "spend": 156.52,
-  "ctr": 3.03786,
-  "cpc": 1.16806,
-  "cpm": 35.484017,
-  "reach": 3208,
-  "conversions": 4,
-  "conversion_value": 115.71,
-  "purchase_conversions": 3,
-  "purchase_conversion_value": 115.71,
-  "roas": 0.7392665474060822,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 562,
+  "clicks": 20,
+  "spend": 24.74,
+  "ctr": 3.558719,
+  "cpc": 1.237,
+  "cpm": 44.021352,
+  "reach": 508,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120251746374210229",
@@ -313,16 +285,15 @@
   "campaign_id": "120240387155430229",
   "campaign_name": "BOF | Retargeting",
   "account_id": "act_2157906551266386",
-  "impressions": 2293,
-  "clicks": 39,
-  "spend": 59.77,
-  "ctr": 1.700829,
-  "cpc": 1.532564,
-  "cpm": 26.066289,
-  "reach": 1899,
-  "conversions": 3,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 188,
+  "clicks": 4,
+  "spend": 5.14,
+  "ctr": 2.12766,
+  "cpc": 1.285,
+  "cpm": 27.340426,
+  "reach": 183,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120251746378570229",
@@ -332,20 +303,20 @@
   "campaign_id": "120240387155430229",
   "campaign_name": "BOF | Retargeting",
   "account_id": "act_2157906551266386",
-  "impressions": 8568,
-  "clicks": 207,
-  "spend": 250.4,
-  "ctr": 2.415966,
-  "cpc": 1.209662,
-  "cpm": 29.225023,
-  "reach": 4989,
-  "conversions": 5,
-  "conversion_value": 311.75,
-  "purchase_conversions": 5,
-  "purchase_conversion_value": 311.75,
-  "roas": 1.2450079872204474,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 7756,
+  "clicks": 175,
+  "spend": 220.35,
+  "ctr": 2.256318,
+  "cpc": 1.259143,
+  "cpm": 28.410263,
+  "reach": 4721,
+  "conversions": 4,
+  "conversion_value": 228.86,
+  "purchase_conversions": 4,
+  "purchase_conversion_value": 228.86,
+  "roas": 1.038620376673474,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120251900885360229",
@@ -355,20 +326,20 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 38550,
-  "clicks": 465,
-  "spend": 753.87,
-  "ctr": 1.206226,
-  "cpc": 1.621226,
-  "cpm": 19.555642,
-  "reach": 25201,
-  "conversions": 18,
-  "conversion_value": 705.12,
-  "purchase_conversions": 18,
-  "purchase_conversion_value": 705.12,
-  "roas": 0.9353336782203828,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 35308,
+  "clicks": 428,
+  "spend": 681.97,
+  "ctr": 1.21219,
+  "cpc": 1.593388,
+  "cpm": 19.314886,
+  "reach": 23944,
+  "conversions": 14,
+  "conversion_value": 574.07,
+  "purchase_conversions": 14,
+  "purchase_conversion_value": 574.07,
+  "roas": 0.8417818965643651,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120251923591080229",
@@ -378,20 +349,20 @@
   "campaign_id": "120250521224510229",
   "campaign_name": "#8 MULTI_ASC_TOM_Broad_No Excl (TOF | Testing)",
   "account_id": "act_2157906551266386",
-  "impressions": 239665,
-  "clicks": 3726,
-  "spend": 5713.31,
-  "ctr": 1.55467,
-  "cpc": 1.533363,
-  "cpm": 23.838733,
-  "reach": 77014,
-  "conversions": 172,
-  "conversion_value": 9939.46,
-  "purchase_conversions": 172,
-  "purchase_conversion_value": 9939.46,
-  "roas": 1.7397025542111313,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 230332,
+  "clicks": 3505,
+  "spend": 5406.96,
+  "ctr": 1.521716,
+  "cpc": 1.542642,
+  "cpm": 23.474637,
+  "reach": 76242,
+  "conversions": 153,
+  "conversion_value": 8923.22,
+  "purchase_conversions": 153,
+  "purchase_conversion_value": 8923.22,
+  "roas": 1.6503210676609406,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120251958579810229",
@@ -408,30 +379,8 @@
   "cpc": 0,
   "cpm": 0,
   "reach": 0,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
- },
- {
-  "ad_id": "120252009915390229",
-  "ad_name": "AKTIV | 15c Value | Heritage R1",
-  "adset_id": "120252009912490229",
-  "adset_name": "AKTIV | Heritage Statics R1 | Broad AU | PAUSED",
-  "campaign_id": "120250521224510229",
-  "campaign_name": "#8 MULTI_ASC_TOM_Broad_No Excl (TOF | Testing)",
-  "account_id": "act_2157906551266386",
-  "impressions": 0,
-  "clicks": 0,
-  "spend": 0,
-  "ctr": 0,
-  "cpc": 0,
-  "cpm": 0,
-  "reach": 0,
-  "conversions": 1,
-  "conversion_value": 50.75,
-  "purchase_conversions": 1,
-  "purchase_conversion_value": 50.75,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252011634340229",
@@ -448,8 +397,8 @@
   "cpc": 0,
   "cpm": 0,
   "reach": 0,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252065633970229",
@@ -459,20 +408,20 @@
   "campaign_id": "120250521224510229",
   "campaign_name": "#8 MULTI_ASC_TOM_Broad_No Excl (TOF | Testing)",
   "account_id": "act_2157906551266386",
-  "impressions": 7233,
-  "clicks": 108,
-  "spend": 176.47,
-  "ctr": 1.493156,
-  "cpc": 1.633981,
-  "cpm": 24.397899,
-  "reach": 5598,
-  "conversions": 4,
-  "conversion_value": 165.42,
-  "purchase_conversions": 4,
-  "purchase_conversion_value": 165.42,
-  "roas": 0.9373831246104153,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 6044,
+  "clicks": 85,
+  "spend": 142.14,
+  "ctr": 1.406353,
+  "cpc": 1.672235,
+  "cpm": 23.517538,
+  "reach": 4780,
+  "conversions": 2,
+  "conversion_value": 73.07,
+  "purchase_conversions": 2,
+  "purchase_conversion_value": 73.07,
+  "roas": 0.5140706345856199,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252081673820229",
@@ -482,15 +431,15 @@
   "campaign_id": "120250521224510229",
   "campaign_name": "#8 MULTI_ASC_TOM_Broad_No Excl (TOF | Testing)",
   "account_id": "act_2157906551266386",
-  "impressions": 13,
-  "clicks": 1,
-  "spend": 0.44,
-  "ctr": 7.692308,
-  "cpc": 0.44,
-  "cpm": 33.846154,
-  "reach": 13,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 0,
+  "clicks": 0,
+  "spend": 0,
+  "ctr": 0,
+  "cpc": 0,
+  "cpm": 0,
+  "reach": 0,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252081675630229",
@@ -500,15 +449,15 @@
   "campaign_id": "120250521224510229",
   "campaign_name": "#8 MULTI_ASC_TOM_Broad_No Excl (TOF | Testing)",
   "account_id": "act_2157906551266386",
-  "impressions": 2695,
-  "clicks": 26,
-  "spend": 50.6,
-  "ctr": 0.96475,
-  "cpc": 1.946154,
-  "cpm": 18.77551,
-  "reach": 1917,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 2677,
+  "clicks": 25,
+  "spend": 49.99,
+  "ctr": 0.933881,
+  "cpc": 1.9996,
+  "cpm": 18.673889,
+  "reach": 1901,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252081682290229",
@@ -530,8 +479,8 @@
   "purchase_conversions": 5,
   "purchase_conversion_value": 262.27,
   "roas": 3.7861989317164717,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252081682740229",
@@ -541,15 +490,15 @@
   "campaign_id": "120250521224510229",
   "campaign_name": "#8 MULTI_ASC_TOM_Broad_No Excl (TOF | Testing)",
   "account_id": "act_2157906551266386",
-  "impressions": 1260,
-  "clicks": 33,
-  "spend": 37,
-  "ctr": 2.619048,
-  "cpc": 1.121212,
-  "cpm": 29.365079,
-  "reach": 1061,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 207,
+  "clicks": 4,
+  "spend": 6.22,
+  "ctr": 1.932367,
+  "cpc": 1.555,
+  "cpm": 30.048309,
+  "reach": 192,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252087821820229",
@@ -559,38 +508,20 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 21528,
-  "clicks": 296,
-  "spend": 446.53,
-  "ctr": 1.374954,
-  "cpc": 1.508547,
-  "cpm": 20.741825,
-  "reach": 16220,
-  "conversions": 14,
-  "conversion_value": 605.1,
-  "purchase_conversions": 14,
-  "purchase_conversion_value": 605.1,
-  "roas": 1.3551161176180773,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
- },
- {
-  "ad_id": "120252087826340229",
-  "ad_name": "Aktiv Herbal \u00b7 edited",
-  "adset_id": "120246084126920229",
-  "adset_name": "Herbal",
-  "campaign_id": "120241478653830229",
-  "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
-  "account_id": "act_2157906551266386",
-  "impressions": 0,
-  "clicks": 0,
-  "spend": 0,
-  "ctr": 0,
-  "cpc": 0,
-  "cpm": 0,
-  "reach": 0,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 15938,
+  "clicks": 212,
+  "spend": 336.31,
+  "ctr": 1.330154,
+  "cpc": 1.586368,
+  "cpm": 21.101142,
+  "reach": 12827,
+  "conversions": 10,
+  "conversion_value": 468.7,
+  "purchase_conversions": 10,
+  "purchase_conversion_value": 468.7,
+  "roas": 1.3936546638518033,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252101278100229",
@@ -600,15 +531,15 @@
   "campaign_id": "120250521224510229",
   "campaign_name": "#8 MULTI_ASC_TOM_Broad_No Excl (TOF | Testing)",
   "account_id": "act_2157906551266386",
-  "impressions": 2536,
-  "clicks": 36,
-  "spend": 59.53,
-  "ctr": 1.419558,
-  "cpc": 1.653611,
-  "cpm": 23.473975,
-  "reach": 1262,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 1933,
+  "clicks": 28,
+  "spend": 46.91,
+  "ctr": 1.448526,
+  "cpc": 1.675357,
+  "cpm": 24.267977,
+  "reach": 1053,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252101285550229",
@@ -618,20 +549,20 @@
   "campaign_id": "120250521224510229",
   "campaign_name": "#8 MULTI_ASC_TOM_Broad_No Excl (TOF | Testing)",
   "account_id": "act_2157906551266386",
-  "impressions": 2288,
-  "clicks": 52,
-  "spend": 76.01,
-  "ctr": 2.272727,
-  "cpc": 1.461731,
-  "cpm": 33.221154,
-  "reach": 1460,
-  "conversions": 3,
-  "conversion_value": 90.79,
-  "purchase_conversions": 3,
-  "purchase_conversion_value": 90.79,
-  "roas": 1.1944480989343507,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 1648,
+  "clicks": 35,
+  "spend": 57.73,
+  "ctr": 2.123786,
+  "cpc": 1.649429,
+  "cpm": 35.03034,
+  "reach": 1112,
+  "conversions": 2,
+  "conversion_value": 50.64,
+  "purchase_conversions": 2,
+  "purchase_conversion_value": 50.64,
+  "roas": 0.8771869045556904,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252103414130229",
@@ -641,33 +572,15 @@
   "campaign_id": "120250521224510229",
   "campaign_name": "#8 MULTI_ASC_TOM_Broad_No Excl (TOF | Testing)",
   "account_id": "act_2157906551266386",
-  "impressions": 33,
+  "impressions": 31,
   "clicks": 1,
-  "spend": 1.38,
-  "ctr": 3.030303,
-  "cpc": 1.38,
-  "cpm": 41.818182,
-  "reach": 32,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
- },
- {
-  "ad_id": "120252103938940229",
-  "ad_name": "Aktiv Herbal \u00b7 Exploded Reveal \u00b7 photoreal",
-  "adset_id": "120246084126920229",
-  "adset_name": "Herbal",
-  "campaign_id": "120241478653830229",
-  "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
-  "account_id": "act_2157906551266386",
-  "impressions": 0,
-  "clicks": 0,
-  "spend": 0,
-  "ctr": 0,
-  "cpc": 0,
-  "cpm": 0,
-  "reach": 0,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "spend": 1.37,
+  "ctr": 3.225806,
+  "cpc": 1.37,
+  "cpm": 44.193548,
+  "reach": 30,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252104043400229",
@@ -677,15 +590,15 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 1196,
-  "clicks": 7,
-  "spend": 22.76,
-  "ctr": 0.585284,
-  "cpc": 3.251429,
-  "cpm": 19.0301,
-  "reach": 861,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 146,
+  "clicks": 1,
+  "spend": 3.19,
+  "ctr": 0.684932,
+  "cpc": 3.19,
+  "cpm": 21.849315,
+  "reach": 138,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252104082670229",
@@ -695,20 +608,20 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 6861,
-  "clicks": 77,
-  "spend": 113.13,
-  "ctr": 1.122285,
-  "cpc": 1.469221,
-  "cpm": 16.48885,
-  "reach": 3573,
+  "impressions": 6604,
+  "clicks": 74,
+  "spend": 108.39,
+  "ctr": 1.120533,
+  "cpc": 1.46473,
+  "cpm": 16.41278,
+  "reach": 3477,
   "conversions": 6,
   "conversion_value": 265.65,
   "purchase_conversions": 6,
   "purchase_conversion_value": 265.65,
-  "roas": 2.3481835057014053,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "roas": 2.4508718516468306,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252104098650229",
@@ -718,15 +631,15 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 1740,
-  "clicks": 24,
-  "spend": 38.16,
-  "ctr": 1.37931,
-  "cpc": 1.59,
-  "cpm": 21.931034,
-  "reach": 1322,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 436,
+  "clicks": 5,
+  "spend": 8.6,
+  "ctr": 1.146789,
+  "cpc": 1.72,
+  "cpm": 19.724771,
+  "reach": 392,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252106862120229",
@@ -736,15 +649,15 @@
   "campaign_id": "120250521224510229",
   "campaign_name": "#8 MULTI_ASC_TOM_Broad_No Excl (TOF | Testing)",
   "account_id": "act_2157906551266386",
-  "impressions": 132,
-  "clicks": 8,
-  "spend": 3.34,
-  "ctr": 6.060606,
-  "cpc": 0.4175,
-  "cpm": 25.30303,
-  "reach": 102,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 101,
+  "clicks": 5,
+  "spend": 2.56,
+  "ctr": 4.950495,
+  "cpc": 0.512,
+  "cpm": 25.346535,
+  "reach": 79,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252106877550229",
@@ -766,8 +679,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 40.15,
   "roas": 1.156727167963123,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252106889370229",
@@ -784,8 +697,8 @@
   "cpc": 1.142,
   "cpm": 36.139241,
   "reach": 131,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252106889390229",
@@ -795,38 +708,20 @@
   "campaign_id": "120250521224510229",
   "campaign_name": "#8 MULTI_ASC_TOM_Broad_No Excl (TOF | Testing)",
   "account_id": "act_2157906551266386",
-  "impressions": 382,
+  "impressions": 381,
   "clicks": 13,
-  "spend": 12,
-  "ctr": 3.403141,
-  "cpc": 0.923077,
-  "cpm": 31.413613,
-  "reach": 306,
+  "spend": 11.98,
+  "ctr": 3.412073,
+  "cpc": 0.921538,
+  "cpm": 31.44357,
+  "reach": 305,
   "conversions": 1,
   "conversion_value": 69.5,
   "purchase_conversions": 1,
   "purchase_conversion_value": 69.5,
-  "roas": 5.791666666666667,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
- },
- {
-  "ad_id": "120252107025650229",
-  "ad_name": "Flora \u00b7 Bold Headliner \u00b7 photoreal",
-  "adset_id": "120244410306410229",
-  "adset_name": "Flora / Bad Breath",
-  "campaign_id": "120241478653830229",
-  "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
-  "account_id": "act_2157906551266386",
-  "impressions": 0,
-  "clicks": 0,
-  "spend": 0,
-  "ctr": 0,
-  "cpc": 0,
-  "cpm": 0,
-  "reach": 0,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "roas": 5.801335559265442,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252113947000229",
@@ -836,20 +731,20 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 196442,
-  "clicks": 5072,
-  "spend": 5289.46,
-  "ctr": 2.581933,
-  "cpc": 1.042875,
-  "cpm": 26.926319,
-  "reach": 121113,
-  "conversions": 107,
-  "conversion_value": 5190.18,
-  "purchase_conversions": 107,
-  "purchase_conversion_value": 5190.18,
-  "roas": 0.9812305982085128,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 144776,
+  "clicks": 3627,
+  "spend": 3929.28,
+  "ctr": 2.505249,
+  "cpc": 1.083342,
+  "cpm": 27.14041,
+  "reach": 96401,
+  "conversions": 63,
+  "conversion_value": 3124.49,
+  "purchase_conversions": 63,
+  "purchase_conversion_value": 3124.49,
+  "roas": 0.7951813054809023,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252132889950229",
@@ -866,8 +761,8 @@
   "cpc": 0,
   "cpm": 0,
   "reach": 0,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252133227160229",
@@ -884,8 +779,8 @@
   "cpc": 0,
   "cpm": 0,
   "reach": 0,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252133227370229",
@@ -895,15 +790,15 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 2452,
-  "clicks": 44,
-  "spend": 71.03,
-  "ctr": 1.794454,
-  "cpc": 1.614318,
-  "cpm": 28.968189,
-  "reach": 2007,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 363,
+  "clicks": 11,
+  "spend": 11.13,
+  "ctr": 3.030303,
+  "cpc": 1.011818,
+  "cpm": 30.661157,
+  "reach": 316,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252133227400229",
@@ -913,15 +808,15 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 1877,
-  "clicks": 15,
-  "spend": 50.43,
-  "ctr": 0.799148,
-  "cpc": 3.362,
-  "cpm": 26.867342,
-  "reach": 1400,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 1694,
+  "clicks": 12,
+  "spend": 45.12,
+  "ctr": 0.708383,
+  "cpc": 3.76,
+  "cpm": 26.635183,
+  "reach": 1280,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252133228680229",
@@ -931,20 +826,20 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 2192,
-  "clicks": 29,
-  "spend": 74.14,
-  "ctr": 1.322993,
-  "cpc": 2.556552,
-  "cpm": 33.822993,
-  "reach": 1495,
+  "impressions": 2040,
+  "clicks": 28,
+  "spend": 66.78,
+  "ctr": 1.372549,
+  "cpc": 2.385,
+  "cpm": 32.735294,
+  "reach": 1400,
   "conversions": 1,
   "conversion_value": 73.41,
   "purchase_conversions": 1,
   "purchase_conversion_value": 73.41,
-  "roas": 0.9901537631507957,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "roas": 1.0992812219227313,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252133228780229",
@@ -954,42 +849,20 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 26489,
-  "clicks": 693,
-  "spend": 913.79,
-  "ctr": 2.61618,
-  "cpc": 1.3186,
-  "cpm": 34.496961,
-  "reach": 19583,
-  "conversions": 14,
-  "conversion_value": 837.78,
-  "purchase_conversions": 14,
-  "purchase_conversion_value": 837.78,
-  "roas": 0.9168189627813831,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
- },
- {
-  "ad_id": "120252133228790229",
-  "ad_name": "AKTIV | Did You Know Gum Line | RB2",
-  "adset_id": "120245973238020229",
-  "adset_name": "Aktiv - Original",
-  "campaign_id": "120241478653830229",
-  "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
-  "account_id": "act_2157906551266386",
-  "impressions": 0,
-  "clicks": 0,
-  "spend": 0,
-  "ctr": 0,
-  "cpc": 0,
-  "cpm": 0,
-  "reach": 0,
-  "conversions": 1,
-  "conversion_value": 69.5,
-  "purchase_conversions": 1,
-  "purchase_conversion_value": 69.5,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 22284,
+  "clicks": 557,
+  "spend": 776.51,
+  "ctr": 2.499551,
+  "cpc": 1.394093,
+  "cpm": 34.846078,
+  "reach": 17259,
+  "conversions": 7,
+  "conversion_value": 382.91,
+  "purchase_conversions": 7,
+  "purchase_conversion_value": 382.91,
+  "roas": 0.4931166372615936,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252133229820229",
@@ -999,20 +872,20 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 23804,
-  "clicks": 447,
-  "spend": 604.24,
-  "ctr": 1.877836,
-  "cpc": 1.351767,
-  "cpm": 25.383969,
-  "reach": 19347,
-  "conversions": 12,
-  "conversion_value": 656.74,
-  "purchase_conversions": 12,
-  "purchase_conversion_value": 656.74,
-  "roas": 1.0868860055607044,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 4560,
+  "clicks": 106,
+  "spend": 125.59,
+  "ctr": 2.324561,
+  "cpc": 1.184811,
+  "cpm": 27.541667,
+  "reach": 4136,
+  "conversions": 5,
+  "conversion_value": 386.04,
+  "purchase_conversions": 5,
+  "purchase_conversion_value": 386.04,
+  "roas": 3.0738116092045544,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252170110990229",
@@ -1022,20 +895,20 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 32278,
-  "clicks": 339,
-  "spend": 566.29,
-  "ctr": 1.050251,
-  "cpc": 1.670472,
-  "cpm": 17.544148,
-  "reach": 17120,
-  "conversions": 12,
-  "conversion_value": 943.03,
-  "purchase_conversions": 12,
-  "purchase_conversion_value": 943.03,
-  "roas": 1.6652775079906055,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 28893,
+  "clicks": 305,
+  "spend": 512.38,
+  "ctr": 1.055619,
+  "cpc": 1.679934,
+  "cpm": 17.733707,
+  "reach": 16108,
+  "conversions": 8,
+  "conversion_value": 473.38,
+  "purchase_conversions": 8,
+  "purchase_conversion_value": 473.38,
+  "roas": 0.923884616885905,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252170115130229",
@@ -1045,20 +918,20 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 131100,
-  "clicks": 4072,
-  "spend": 3538.01,
-  "ctr": 3.106026,
-  "cpc": 0.868863,
-  "cpm": 26.987109,
-  "reach": 86796,
-  "conversions": 55,
-  "conversion_value": 3415.41,
-  "purchase_conversions": 55,
-  "purchase_conversion_value": 3415.41,
-  "roas": 0.9653477519848728,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 108768,
+  "clicks": 3531,
+  "spend": 3056.09,
+  "ctr": 3.246359,
+  "cpc": 0.865503,
+  "cpm": 28.097326,
+  "reach": 76550,
+  "conversions": 45,
+  "conversion_value": 2851.9,
+  "purchase_conversions": 45,
+  "purchase_conversion_value": 2851.9,
+  "roas": 0.9331858682172318,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252170124110229",
@@ -1079,8 +952,8 @@
   "conversion_value": 107.7,
   "purchase_conversions": 1,
   "purchase_conversion_value": 107.7,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252170124460229",
@@ -1097,26 +970,8 @@
   "cpc": 0,
   "cpm": 0,
   "reach": 0,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
- },
- {
-  "ad_id": "120252170124850229",
-  "ad_name": "White | Image | 6-Month Journey \u2014 W1 MAIN TOF",
-  "adset_id": "120252087770650229",
-  "adset_name": "White & Repair",
-  "campaign_id": "120241478653830229",
-  "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
-  "account_id": "act_2157906551266386",
-  "impressions": 0,
-  "clicks": 0,
-  "spend": 0,
-  "ctr": 0,
-  "cpc": 0,
-  "cpm": 0,
-  "reach": 0,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252207343680229",
@@ -1126,20 +981,20 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 25741,
-  "clicks": 403,
-  "spend": 666.78,
-  "ctr": 1.565596,
-  "cpc": 1.654541,
-  "cpm": 25.903423,
-  "reach": 15678,
-  "conversions": 12,
-  "conversion_value": 709.6,
-  "purchase_conversions": 12,
-  "purchase_conversion_value": 709.6,
-  "roas": 1.0642190827559315,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 24863,
+  "clicks": 387,
+  "spend": 633.17,
+  "ctr": 1.55653,
+  "cpc": 1.636098,
+  "cpm": 25.466356,
+  "reach": 15211,
+  "conversions": 11,
+  "conversion_value": 608.56,
+  "purchase_conversions": 11,
+  "purchase_conversion_value": 608.56,
+  "roas": 0.9611320814315271,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252207347310229",
@@ -1149,15 +1004,15 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 848,
-  "clicks": 13,
-  "spend": 43.42,
-  "ctr": 1.533019,
-  "cpc": 3.34,
-  "cpm": 51.20283,
-  "reach": 766,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 256,
+  "clicks": 1,
+  "spend": 15.55,
+  "ctr": 0.390625,
+  "cpc": 15.55,
+  "cpm": 60.742188,
+  "reach": 244,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252207351330229",
@@ -1167,15 +1022,15 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 773,
-  "clicks": 18,
-  "spend": 28.51,
-  "ctr": 2.32859,
-  "cpc": 1.583889,
-  "cpm": 36.882277,
-  "reach": 689,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 218,
+  "clicks": 2,
+  "spend": 10.87,
+  "ctr": 0.917431,
+  "cpc": 5.435,
+  "cpm": 49.862385,
+  "reach": 211,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252253506020229",
@@ -1185,20 +1040,20 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 42501,
-  "clicks": 1294,
-  "spend": 1520.4,
-  "ctr": 3.044634,
-  "cpc": 1.174961,
-  "cpm": 35.773276,
-  "reach": 30463,
-  "conversions": 44,
-  "conversion_value": 2209.41,
-  "purchase_conversions": 44,
-  "purchase_conversion_value": 2209.41,
-  "roas": 1.4531767955801103,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 9122,
+  "clicks": 297,
+  "spend": 340.76,
+  "ctr": 3.255865,
+  "cpc": 1.14734,
+  "cpm": 37.355843,
+  "reach": 8182,
+  "conversions": 19,
+  "conversion_value": 935.41,
+  "purchase_conversions": 19,
+  "purchase_conversion_value": 935.41,
+  "roas": 2.7450698438783894,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252264092610229",
@@ -1208,20 +1063,20 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 1515,
-  "clicks": 33,
-  "spend": 51.36,
-  "ctr": 2.178218,
-  "cpc": 1.556364,
-  "cpm": 33.90099,
-  "reach": 1171,
+  "impressions": 408,
+  "clicks": 12,
+  "spend": 17.85,
+  "ctr": 2.941176,
+  "cpc": 1.4875,
+  "cpm": 43.75,
+  "reach": 357,
   "conversions": 2,
   "conversion_value": 94.6,
   "purchase_conversions": 2,
   "purchase_conversion_value": 94.6,
-  "roas": 1.8419003115264796,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "roas": 5.299719887955181,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252264481780229",
@@ -1231,20 +1086,20 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 21563,
-  "clicks": 202,
-  "spend": 420.24,
-  "ctr": 0.93679,
-  "cpc": 2.080396,
-  "cpm": 19.488939,
-  "reach": 11480,
-  "conversions": 6,
-  "conversion_value": 322.99,
-  "purchase_conversions": 6,
-  "purchase_conversion_value": 322.99,
-  "roas": 0.7685846183133448,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 19856,
+  "clicks": 186,
+  "spend": 389.52,
+  "ctr": 0.936745,
+  "cpc": 2.094194,
+  "cpm": 19.617244,
+  "reach": 10967,
+  "conversions": 5,
+  "conversion_value": 211.51,
+  "purchase_conversions": 5,
+  "purchase_conversion_value": 211.51,
+  "roas": 0.5430016430478538,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252264724230229",
@@ -1254,15 +1109,15 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 3030,
-  "clicks": 22,
-  "spend": 68.11,
-  "ctr": 0.726073,
-  "cpc": 3.095909,
-  "cpm": 22.478548,
-  "reach": 2230,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 1001,
+  "clicks": 8,
+  "spend": 24.43,
+  "ctr": 0.799201,
+  "cpc": 3.05375,
+  "cpm": 24.405594,
+  "reach": 789,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252265285140229",
@@ -1272,33 +1127,15 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 3580,
-  "clicks": 27,
-  "spend": 85.83,
-  "ctr": 0.75419,
-  "cpc": 3.178889,
-  "cpm": 23.97486,
-  "reach": 2502,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
- },
- {
-  "ad_id": "120252265324100229",
-  "ad_name": "Aktiv Herbal \u00b7 edited",
-  "adset_id": "120246084126920229",
-  "adset_name": "Herbal",
-  "campaign_id": "120241478653830229",
-  "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
-  "account_id": "act_2157906551266386",
-  "impressions": 9,
-  "clicks": 0,
-  "spend": 0.11,
-  "ctr": 0,
-  "cpc": 0,
-  "cpm": 12.222222,
-  "reach": 9,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 2256,
+  "clicks": 17,
+  "spend": 54.21,
+  "ctr": 0.753546,
+  "cpc": 3.188824,
+  "cpm": 24.029255,
+  "reach": 1533,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252265515140229",
@@ -1308,20 +1145,20 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 10689,
-  "clicks": 73,
-  "spend": 191.68,
-  "ctr": 0.682945,
-  "cpc": 2.625753,
-  "cpm": 17.932454,
-  "reach": 5928,
+  "impressions": 10193,
+  "clicks": 70,
+  "spend": 184.5,
+  "ctr": 0.686746,
+  "cpc": 2.635714,
+  "cpm": 18.100657,
+  "reach": 5717,
   "conversions": 4,
   "conversion_value": 250.87,
   "purchase_conversions": 4,
   "purchase_conversion_value": 250.87,
-  "roas": 1.3087959098497495,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "roas": 1.3597289972899729,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252265515450229",
@@ -1331,20 +1168,20 @@
   "campaign_id": "120241478653830229",
   "campaign_name": "#6 MULTI_ASC_TOM_Broad_No Excl (MAIN | TOF)",
   "account_id": "act_2157906551266386",
-  "impressions": 5620,
-  "clicks": 60,
-  "spend": 113.71,
-  "ctr": 1.067616,
-  "cpc": 1.895167,
-  "cpm": 20.233096,
-  "reach": 3576,
+  "impressions": 5463,
+  "clicks": 57,
+  "spend": 111.26,
+  "ctr": 1.043383,
+  "cpc": 1.95193,
+  "cpm": 20.366099,
+  "reach": 3507,
   "conversions": 1,
   "conversion_value": 85.63,
   "purchase_conversions": 1,
   "purchase_conversion_value": 85.63,
-  "roas": 0.7530560196992349,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "roas": 0.7696386841632212,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252272543090229",
@@ -1366,8 +1203,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 28.2,
   "roas": 0.5439814814814814,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252272720070229",
@@ -1389,8 +1226,8 @@
   "purchase_conversions": 6,
   "purchase_conversion_value": 294,
   "roas": 1.2516497083741327,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252272721010229",
@@ -1412,8 +1249,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 68.35,
   "roas": 1.4661089661089661,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252357615840229",
@@ -1435,8 +1272,8 @@
   "purchase_conversions": 63,
   "purchase_conversion_value": 3813.95,
   "roas": 2.350879896446513,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252357874320229",
@@ -1458,8 +1295,8 @@
   "purchase_conversions": 16,
   "purchase_conversion_value": 962.89,
   "roas": 1.1152692356695275,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252357912980229",
@@ -1481,8 +1318,8 @@
   "purchase_conversions": 5,
   "purchase_conversion_value": 269.99,
   "roas": 1.2532609200204243,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252357936140229",
@@ -1504,8 +1341,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 112.44,
   "roas": 0.5338777835810264,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252357952280229",
@@ -1527,8 +1364,8 @@
   "purchase_conversions": 36,
   "purchase_conversion_value": 1831.92,
   "roas": 1.3155808341951052,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252373130070229",
@@ -1550,8 +1387,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 79.19,
   "roas": 0.4464930085701398,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252373360930229",
@@ -1573,8 +1410,8 @@
   "purchase_conversions": 13,
   "purchase_conversion_value": 500.43,
   "roas": 0.9078095238095238,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252373399110229",
@@ -1596,8 +1433,8 @@
   "purchase_conversions": 15,
   "purchase_conversion_value": 1017.69,
   "roas": 0.8610918382887991,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252373973340229",
@@ -1619,8 +1456,8 @@
   "purchase_conversions": 4,
   "purchase_conversion_value": 107.39,
   "roas": 0.34282521947326416,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252374055790229",
@@ -1642,8 +1479,8 @@
   "purchase_conversions": 57,
   "purchase_conversion_value": 3806.57,
   "roas": 1.9504767858332352,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252374238600229",
@@ -1665,8 +1502,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 63,
   "roas": 0.4864864864864865,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252403246350229",
@@ -1688,8 +1525,8 @@
   "purchase_conversions": 10,
   "purchase_conversion_value": 433.57,
   "roas": 0.8123395724429955,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252403365200229",
@@ -1711,8 +1548,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 26.2,
   "roas": 0.132156368221942,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252403393810229",
@@ -1734,8 +1571,8 @@
   "purchase_conversions": 105,
   "purchase_conversion_value": 5310.01,
   "roas": 1.607724937250402,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252403450150229",
@@ -1757,8 +1594,8 @@
   "purchase_conversions": 8,
   "purchase_conversion_value": 466.14,
   "roas": 0.7823635051442575,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252403555090229",
@@ -1780,8 +1617,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 32.14,
   "roas": 0.21739718614718614,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252404007450229",
@@ -1803,8 +1640,8 @@
   "purchase_conversions": 16,
   "purchase_conversion_value": 579.7,
   "roas": 1.4590989176944376,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252404007480229",
@@ -1826,8 +1663,8 @@
   "purchase_conversions": 18,
   "purchase_conversion_value": 1046.13,
   "roas": 1.0858278668105954,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252404007490229",
@@ -1849,8 +1686,8 @@
   "purchase_conversions": 222,
   "purchase_conversion_value": 11386.71,
   "roas": 1.8386301396406286,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252448686490229",
@@ -1872,8 +1709,8 @@
   "purchase_conversions": 67,
   "purchase_conversion_value": 2945.44,
   "roas": 1.0147242222758122,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252448752590229",
@@ -1895,8 +1732,8 @@
   "purchase_conversions": 236,
   "purchase_conversion_value": 13674.14,
   "roas": 1.9258890984300374,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252448788140229",
@@ -1918,8 +1755,8 @@
   "purchase_conversions": 8,
   "purchase_conversion_value": 307.7,
   "roas": 1.0943557278514777,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252448818260229",
@@ -1941,8 +1778,8 @@
   "purchase_conversions": 119,
   "purchase_conversion_value": 4973.78,
   "roas": 1.336610062909983,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252448831490229",
@@ -1952,20 +1789,20 @@
   "campaign_id": "120252372672760229",
   "campaign_name": "#7 MULTI_ASC_TOM_Detailed_No Excl (GermanysInvestment_AllProd_ABO_Acq_Aus_041026)",
   "account_id": "act_2157906551266386",
-  "impressions": 889390,
-  "clicks": 17308,
-  "spend": 14019.24,
-  "ctr": 1.946053,
-  "cpc": 0.809986,
-  "cpm": 15.762759,
-  "reach": 185909,
-  "conversions": 451,
-  "conversion_value": 29828.7,
-  "purchase_conversions": 451,
-  "purchase_conversion_value": 29828.7,
-  "roas": 2.1276973644791015,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 906719,
+  "clicks": 17532,
+  "spend": 14218.81,
+  "ctr": 1.933565,
+  "cpc": 0.81102,
+  "cpm": 15.681606,
+  "reach": 186947,
+  "conversions": 459,
+  "conversion_value": 30295.72,
+  "purchase_conversions": 459,
+  "purchase_conversion_value": 30295.72,
+  "roas": 2.130679009002863,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252448897710229",
@@ -1987,8 +1824,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 69.11,
   "roas": 0.24575939689200244,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252448923880229",
@@ -2010,8 +1847,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 298.43,
   "roas": 1.1826035268476323,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252449098550229",
@@ -2033,8 +1870,8 @@
   "purchase_conversions": 823,
   "purchase_conversion_value": 51789.09,
   "roas": 2.0872783008716023,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252449380410229",
@@ -2056,8 +1893,8 @@
   "purchase_conversions": 32,
   "purchase_conversion_value": 1729.51,
   "roas": 1.258063342886655,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252450172400229",
@@ -2074,8 +1911,8 @@
   "cpc": 2.845,
   "cpm": 34.519717,
   "reach": 794,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252450175820229",
@@ -2097,8 +1934,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 50.75,
   "roas": 1.7185912631222484,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252450177910229",
@@ -2120,8 +1957,8 @@
   "purchase_conversions": 14,
   "purchase_conversion_value": 551.41,
   "roas": 1.0359786570473077,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252450179310229",
@@ -2143,8 +1980,8 @@
   "purchase_conversions": 5,
   "purchase_conversion_value": 347.51,
   "roas": 0.839315042024925,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252450181050229",
@@ -2166,8 +2003,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 54.1,
   "roas": 0.4445722738105021,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252450182910229",
@@ -2189,8 +2026,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 73.41,
   "roas": 0.7906300484652665,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252450185520229",
@@ -2207,8 +2044,8 @@
   "cpc": 3.862667,
   "cpm": 49.018613,
   "reach": 1019,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252456275400229",
@@ -2225,8 +2062,8 @@
   "cpc": 4.927778,
   "cpm": 45.674562,
   "reach": 789,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252456981550229",
@@ -2248,8 +2085,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 26.2,
   "roas": 0.13817107900010547,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252456987310229",
@@ -2271,8 +2108,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 172.83,
   "roas": 1.2639315489249672,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252456990870229",
@@ -2289,8 +2126,8 @@
   "cpc": 0.311667,
   "cpm": 21.494253,
   "reach": 78,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252456993820229",
@@ -2312,8 +2149,8 @@
   "purchase_conversions": 14,
   "purchase_conversion_value": 712.24,
   "roas": 0.8933037338049191,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252457211880229",
@@ -2335,8 +2172,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 278.19,
   "roas": 0.8109549906716418,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252457277240229",
@@ -2358,8 +2195,8 @@
   "purchase_conversions": 5,
   "purchase_conversion_value": 152.89,
   "roas": 0.5039720473349375,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252457526210229",
@@ -2381,8 +2218,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 42.15,
   "roas": 0.3322298415701111,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252459342570229",
@@ -2399,8 +2236,8 @@
   "cpc": 1.134872,
   "cpm": 28.024483,
   "reach": 4062,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252461307410229",
@@ -2422,8 +2259,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 69.2,
   "roas": 0.5658680186442064,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252461400300229",
@@ -2440,8 +2277,8 @@
   "cpc": 3.498333,
   "cpm": 29.469989,
   "reach": 2303,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252467186380229",
@@ -2463,8 +2300,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 12.25,
   "roas": 0.07525494532497849,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252467221540229",
@@ -2486,8 +2323,8 @@
   "purchase_conversions": 8,
   "purchase_conversion_value": 250.63,
   "roas": 0.6636041092988774,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252467242840229",
@@ -2504,8 +2341,8 @@
   "cpc": 3.721957,
   "cpm": 34.869654,
   "reach": 3650,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252467311720229",
@@ -2527,8 +2364,8 @@
   "purchase_conversions": 17,
   "purchase_conversion_value": 1006.02,
   "roas": 1.1946562166013537,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252467458130229",
@@ -2550,8 +2387,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 21.28,
   "roas": 0.14115149907137173,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252467512850229",
@@ -2573,8 +2410,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 50.75,
   "roas": 0.2599631185329372,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252467538100229",
@@ -2596,8 +2433,8 @@
   "purchase_conversions": 12,
   "purchase_conversion_value": 517.75,
   "roas": 0.9744231565475966,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252467580010229",
@@ -2614,8 +2451,8 @@
   "cpc": 2.429483,
   "cpm": 47.316991,
   "reach": 2351,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252467695870229",
@@ -2632,8 +2469,8 @@
   "cpc": 3.182857,
   "cpm": 37.082766,
   "reach": 4717,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252483881130229",
@@ -2655,8 +2492,8 @@
   "purchase_conversions": 4,
   "purchase_conversion_value": 162.33,
   "roas": 2.112846544318626,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252483897600229",
@@ -2678,8 +2515,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 207.18,
   "roas": 0.6638895119684687,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252483911510229",
@@ -2701,8 +2538,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 220.7,
   "roas": 0.9815432510562597,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252483996470229",
@@ -2724,8 +2561,8 @@
   "purchase_conversions": 13,
   "purchase_conversion_value": 729.24,
   "roas": 1.0061535914346422,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252484687110229",
@@ -2742,8 +2579,8 @@
   "cpc": 1.548966,
   "cpm": 43.359073,
   "reach": 1897,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252484735180229",
@@ -2765,8 +2602,8 @@
   "purchase_conversions": 5,
   "purchase_conversion_value": 268.29,
   "roas": 1.2096032461677186,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252484737230229",
@@ -2788,8 +2625,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 112.02,
   "roas": 0.5348548510313216,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252484883770229",
@@ -2811,8 +2648,8 @@
   "purchase_conversions": 6,
   "purchase_conversion_value": 274.79,
   "roas": 1.0898742712092968,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252484984770229",
@@ -2834,8 +2671,8 @@
   "purchase_conversions": 4,
   "purchase_conversion_value": 33.53,
   "roas": 0.2586592609735401,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252485544760229",
@@ -2857,8 +2694,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 193.97,
   "roas": 0.7772791023842917,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252533406760229",
@@ -2875,8 +2712,8 @@
   "cpc": 0.86568,
   "cpm": 41.860735,
   "reach": 1890,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252533604790229",
@@ -2898,8 +2735,8 @@
   "purchase_conversions": 4,
   "purchase_conversion_value": 295.64,
   "roas": 1.0809506398537476,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252533979750229",
@@ -2916,8 +2753,8 @@
   "cpc": 1.157667,
   "cpm": 39.864555,
   "reach": 2796,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252543825770229",
@@ -2939,8 +2776,8 @@
   "purchase_conversions": 20,
   "purchase_conversion_value": 1830.61,
   "roas": 1.4012308351767793,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252590763000229",
@@ -2962,8 +2799,8 @@
   "purchase_conversions": 5,
   "purchase_conversion_value": 228.83,
   "roas": 1.7420066991473813,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252593912710229",
@@ -2980,8 +2817,8 @@
   "cpc": 3.700909,
   "cpm": 37.729379,
   "reach": 1763,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252593962600229",
@@ -3003,8 +2840,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 38.45,
   "roas": 0.5065208799894613,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252594099930229",
@@ -3021,8 +2858,8 @@
   "cpc": 4.315714,
   "cpm": 35.921522,
   "reach": 656,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252594558500229",
@@ -3044,8 +2881,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 64.7,
   "roas": 0.9981487195310091,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252595155050229",
@@ -3067,8 +2904,8 @@
   "purchase_conversions": 4,
   "purchase_conversion_value": 209.13,
   "roas": 2.658657513348589,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252603255660229",
@@ -3090,8 +2927,8 @@
   "purchase_conversions": 24,
   "purchase_conversion_value": 1357.91,
   "roas": 1.3790788605088105,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252603297790229",
@@ -3113,8 +2950,8 @@
   "purchase_conversions": 5,
   "purchase_conversion_value": 360.58,
   "roas": 1.644681627440248,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252612559800229",
@@ -3136,8 +2973,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 12.25,
   "roas": 0.21066208082545143,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252612997590229",
@@ -3159,8 +2996,8 @@
   "purchase_conversions": 10,
   "purchase_conversion_value": 427.52,
   "roas": 1.2526590289782882,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252613026720229",
@@ -3182,8 +3019,8 @@
   "purchase_conversions": 4,
   "purchase_conversion_value": 145.54,
   "roas": 0.7088102079579213,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252613099110229",
@@ -3205,8 +3042,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 59.18,
   "roas": 0.8493111366245694,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252613206340229",
@@ -3223,8 +3060,8 @@
   "cpc": 1.108632,
   "cpm": 18.700284,
   "reach": 5558,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252718225910229",
@@ -3246,8 +3083,8 @@
   "purchase_conversions": 110,
   "purchase_conversion_value": 6432.79,
   "roas": 1.9252875455299128,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252837496120229",
@@ -3269,8 +3106,8 @@
   "purchase_conversions": 9,
   "purchase_conversion_value": 538.63,
   "roas": 1.3317591791321548,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252837687730229",
@@ -3292,8 +3129,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 12.25,
   "roas": 0.12079676560496992,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252867415770229",
@@ -3315,8 +3152,8 @@
   "purchase_conversions": 5,
   "purchase_conversion_value": 220.94,
   "roas": 1.0228230174528958,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252867549990229",
@@ -3338,8 +3175,8 @@
   "purchase_conversions": 33,
   "purchase_conversion_value": 1721.87,
   "roas": 1.7083907966147098,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252903750100229",
@@ -3361,8 +3198,8 @@
   "purchase_conversions": 20,
   "purchase_conversion_value": 1280.94,
   "roas": 1.9802736337636238,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252924641200229",
@@ -3384,8 +3221,8 @@
   "purchase_conversions": 319,
   "purchase_conversion_value": 23712.39,
   "roas": 2.5196461587503984,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120252958688990229",
@@ -3407,8 +3244,8 @@
   "purchase_conversions": 6,
   "purchase_conversion_value": 235.65,
   "roas": 1.566925992419709,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051335690229",
@@ -3425,8 +3262,8 @@
   "cpc": 0.888571,
   "cpm": 19.060266,
   "reach": 900,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051339820229",
@@ -3448,8 +3285,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 12.25,
   "roas": 0.4467541940189642,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051340870229",
@@ -3466,8 +3303,8 @@
   "cpc": 0.880448,
   "cpm": 16.399778,
   "reach": 2773,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051341780229",
@@ -3489,8 +3326,8 @@
   "purchase_conversions": 4,
   "purchase_conversion_value": 85.65,
   "roas": 0.2058894230769231,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051342500229",
@@ -3512,8 +3349,8 @@
   "purchase_conversions": 8,
   "purchase_conversion_value": 335.44,
   "roas": 0.44052794011425567,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051342820229",
@@ -3530,8 +3367,8 @@
   "cpc": 1.40625,
   "cpm": 16.544118,
   "reach": 585,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051343620229",
@@ -3548,8 +3385,8 @@
   "cpc": 2.4325,
   "cpm": 14.631579,
   "reach": 591,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051344690229",
@@ -3566,8 +3403,8 @@
   "cpc": 0,
   "cpm": 15.943396,
   "reach": 100,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051346170229",
@@ -3584,8 +3421,8 @@
   "cpc": 0.528444,
   "cpm": 22.100372,
   "reach": 926,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051347670229",
@@ -3602,8 +3439,8 @@
   "cpc": 1.592,
   "cpm": 26.533333,
   "reach": 277,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051348750229",
@@ -3620,8 +3457,8 @@
   "cpc": 1.584545,
   "cpm": 20.385965,
   "reach": 658,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051350430229",
@@ -3638,8 +3475,8 @@
   "cpc": 1.705,
   "cpm": 23.517241,
   "reach": 126,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051351630229",
@@ -3661,8 +3498,8 @@
   "purchase_conversions": 17,
   "purchase_conversion_value": 758.8,
   "roas": 0.8516465016049742,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051354600229",
@@ -3684,8 +3521,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 169.06,
   "roas": 0.690181669728516,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051355620229",
@@ -3707,8 +3544,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 12.25,
   "roas": 0.09583789704271632,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051356750229",
@@ -3730,8 +3567,8 @@
   "purchase_conversions": 8,
   "purchase_conversion_value": 609.15,
   "roas": 1.1749898732712227,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051358910229",
@@ -3748,8 +3585,8 @@
   "cpc": 1.082176,
   "cpm": 32.659329,
   "reach": 3101,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051362120229",
@@ -3766,8 +3603,8 @@
   "cpc": 1.69379,
   "cpm": 27.315646,
   "reach": 3536,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051365220229",
@@ -3789,8 +3626,8 @@
   "purchase_conversions": 4,
   "purchase_conversion_value": 232.9,
   "roas": 0.5933002165329258,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051369560229",
@@ -3812,8 +3649,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 86.1,
   "roas": 0.2585352670930547,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051372250229",
@@ -3835,8 +3672,8 @@
   "purchase_conversions": 7,
   "purchase_conversion_value": 376.77,
   "roas": 1.7216687991226465,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051374030229",
@@ -3858,8 +3695,8 @@
   "purchase_conversions": 15,
   "purchase_conversion_value": 1021.74,
   "roas": 1.7296812310609266,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051376160229",
@@ -3876,8 +3713,8 @@
   "cpc": 2.31,
   "cpm": 31.216216,
   "reach": 56,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051377550229",
@@ -3899,8 +3736,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 26.2,
   "roas": 0.20798602841946495,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051380410229",
@@ -3922,8 +3759,8 @@
   "purchase_conversions": 12,
   "purchase_conversion_value": 848.35,
   "roas": 1.2884828602238727,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051384000229",
@@ -3945,8 +3782,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 92.9,
   "roas": 0.622028791429528,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051385560229",
@@ -3968,8 +3805,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 226.66,
   "roas": 0.7801872504474735,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051386570229",
@@ -3991,8 +3828,8 @@
   "purchase_conversions": 19,
   "purchase_conversion_value": 952.26,
   "roas": 2.240769936701414,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051392310229",
@@ -4014,8 +3851,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 135.43,
   "roas": 0.6852011130786745,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253051393950229",
@@ -4037,8 +3874,8 @@
   "purchase_conversions": 30,
   "purchase_conversion_value": 1804.72,
   "roas": 1.2898965063754362,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253094081470229",
@@ -4055,8 +3892,8 @@
   "cpc": 0.732632,
   "cpm": 20.321168,
   "reach": 627,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253112048330229",
@@ -4078,8 +3915,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 78.6,
   "roas": 0.40922580309262246,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253112049450229",
@@ -4096,8 +3933,8 @@
   "cpc": 1.172353,
   "cpm": 22.647727,
   "reach": 811,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253112052020229",
@@ -4114,8 +3951,8 @@
   "cpc": 0.869,
   "cpm": 26.862442,
   "reach": 546,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253112053470229",
@@ -4137,8 +3974,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 90.9,
   "roas": 0.5183326680732167,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253112056050229",
@@ -4155,8 +3992,8 @@
   "cpc": 1.323333,
   "cpm": 24.355828,
   "reach": 147,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253112058180229",
@@ -4173,8 +4010,8 @@
   "cpc": 0,
   "cpm": 22.295082,
   "reach": 59,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253112060210229",
@@ -4191,8 +4028,8 @@
   "cpc": 0,
   "cpm": 20,
   "reach": 12,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253112061750229",
@@ -4209,8 +4046,8 @@
   "cpc": 2.25,
   "cpm": 21.922055,
   "reach": 914,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253112064240229",
@@ -4227,8 +4064,8 @@
   "cpc": 0,
   "cpm": 19.659091,
   "reach": 86,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253113156930229",
@@ -4245,8 +4082,8 @@
   "cpc": 0.867027,
   "cpm": 28.066492,
   "reach": 1001,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253113418050229",
@@ -4263,8 +4100,8 @@
   "cpc": 0,
   "cpm": 24.761905,
   "reach": 19,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253113418060229",
@@ -4281,8 +4118,8 @@
   "cpc": 1.144783,
   "cpm": 43.377265,
   "reach": 537,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253113418080229",
@@ -4299,8 +4136,8 @@
   "cpc": 5.27,
   "cpm": 23.526786,
   "reach": 210,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253113418140229",
@@ -4317,8 +4154,8 @@
   "cpc": 2.9525,
   "cpm": 25.343348,
   "reach": 449,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253113418570229",
@@ -4335,8 +4172,8 @@
   "cpc": 3.39625,
   "cpm": 37.683773,
   "reach": 631,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253113420740229",
@@ -4353,8 +4190,8 @@
   "cpc": 0.703889,
   "cpm": 23.771107,
   "reach": 521,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253113420910229",
@@ -4371,8 +4208,8 @@
   "cpc": 1.17,
   "cpm": 18.571429,
   "reach": 58,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253113420940229",
@@ -4394,8 +4231,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 146.86,
   "roas": 1.588878069890728,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253113421030229",
@@ -4417,8 +4254,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 239.6,
   "roas": 1.7048527109719653,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253113421200229",
@@ -4440,8 +4277,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 60.24,
   "roas": 0.32952245500793176,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253123187940229",
@@ -4463,8 +4300,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 12.25,
   "roas": 0.4855330955212049,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253123188340229",
@@ -4486,8 +4323,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 76.8,
   "roas": 0.7819977599022503,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253123188620229",
@@ -4504,8 +4341,8 @@
   "cpc": 0.983066,
   "cpm": 28.205236,
   "reach": 2691,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253123189040229",
@@ -4527,8 +4364,8 @@
   "purchase_conversions": 6,
   "purchase_conversion_value": 435.82,
   "roas": 3.1989136817381087,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253123189260229",
@@ -4550,8 +4387,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 174.5,
   "roas": 5.246542393265184,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253123190230229",
@@ -4568,8 +4405,8 @@
   "cpc": 0,
   "cpm": 21,
   "reach": 16,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253123191310229",
@@ -4591,8 +4428,8 @@
   "purchase_conversions": 8,
   "purchase_conversion_value": 509.72,
   "roas": 1.3935914260717412,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253123192060229",
@@ -4609,8 +4446,8 @@
   "cpc": 0.905,
   "cpm": 34.150943,
   "reach": 51,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253123192710229",
@@ -4627,8 +4464,8 @@
   "cpc": 11.56,
   "cpm": 38.922559,
   "reach": 231,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253123193270229",
@@ -4650,8 +4487,8 @@
   "purchase_conversions": 15,
   "purchase_conversion_value": 721.14,
   "roas": 1.4087517093182262,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253123193910229",
@@ -4673,8 +4510,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 20.2,
   "roas": 0.09278397868724449,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253123194790229",
@@ -4691,8 +4528,8 @@
   "cpc": 0,
   "cpm": 38.709677,
   "reach": 135,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253123195540229",
@@ -4714,8 +4551,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 66.7,
   "roas": 3.632897603485839,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253123196830229",
@@ -4732,8 +4569,8 @@
   "cpc": 1.339733,
   "cpm": 20.837827,
   "reach": 2843,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253123198390229",
@@ -4755,8 +4592,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 333.57,
   "roas": 0.9703854545454546,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253123199470229",
@@ -4773,8 +4610,8 @@
   "cpc": 10.86,
   "cpm": 35.490196,
   "reach": 257,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253123200240229",
@@ -4796,8 +4633,8 @@
   "purchase_conversions": 6,
   "purchase_conversion_value": 356.19,
   "roas": 1.1792418473762623,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253123201650229",
@@ -4814,8 +4651,8 @@
   "cpc": 0.16,
   "cpm": 13.333333,
   "reach": 12,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253123202830229",
@@ -4837,8 +4674,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 127.7,
   "roas": 0.6124406503285215,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253123203380229",
@@ -4860,8 +4697,8 @@
   "purchase_conversions": 8,
   "purchase_conversion_value": 368.19,
   "roas": 1.8540208469711466,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253124868980229",
@@ -4878,8 +4715,8 @@
   "cpc": 1.465,
   "cpm": 29.276579,
   "reach": 3065,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253124869980229",
@@ -4901,8 +4738,8 @@
   "purchase_conversions": 5,
   "purchase_conversion_value": 267.11,
   "roas": 1.187419426539231,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253124870660229",
@@ -4924,8 +4761,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 155.3,
   "roas": 0.8006392741145538,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253124871320229",
@@ -4947,8 +4784,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 207.1,
   "roas": 1.4416985729202922,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253124874030229",
@@ -4970,8 +4807,8 @@
   "purchase_conversions": 7,
   "purchase_conversion_value": 432.16,
   "roas": 0.9282385033399919,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253124876720229",
@@ -4993,8 +4830,8 @@
   "purchase_conversions": 7,
   "purchase_conversion_value": 294,
   "roas": 0.611290154901757,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253124877500229",
@@ -5016,8 +4853,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 141.7,
   "roas": 0.9657851690294438,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253146463860229",
@@ -5035,8 +4872,8 @@
   "cpm": 9.668121,
   "reach": 7642,
   "conversions": 688,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253161720470229",
@@ -5053,8 +4890,8 @@
   "cpc": 4.15,
   "cpm": 70.338983,
   "reach": 59,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253161721010229",
@@ -5071,8 +4908,8 @@
   "cpc": 0,
   "cpm": 35.227273,
   "reach": 44,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253161721560229",
@@ -5089,8 +4926,8 @@
   "cpc": 6.37,
   "cpm": 30.92233,
   "reach": 368,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253161725320229",
@@ -5107,8 +4944,8 @@
   "cpc": 1.46,
   "cpm": 33.563218,
   "reach": 149,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253161726100229",
@@ -5125,8 +4962,8 @@
   "cpc": 1.393333,
   "cpm": 30.962963,
   "reach": 130,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253161727060229",
@@ -5143,8 +4980,8 @@
   "cpc": 3.35,
   "cpm": 42.405063,
   "reach": 78,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253161727400229",
@@ -5161,8 +4998,8 @@
   "cpc": 1.815,
   "cpm": 28.582677,
   "reach": 111,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253161857820229",
@@ -5179,8 +5016,8 @@
   "cpc": 0,
   "cpm": 13.333333,
   "reach": 3,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253161977310229",
@@ -5197,8 +5034,8 @@
   "cpc": 0,
   "cpm": 21.764706,
   "reach": 17,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253161978270229",
@@ -5215,8 +5052,8 @@
   "cpc": 0.622472,
   "cpm": 18.057366,
   "reach": 2679,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253161986800229",
@@ -5233,8 +5070,8 @@
   "cpc": 0.82,
   "cpm": 24.117647,
   "reach": 34,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253161989440229",
@@ -5251,8 +5088,8 @@
   "cpc": 1.22,
   "cpm": 28.59375,
   "reach": 119,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253161995280229",
@@ -5269,8 +5106,8 @@
   "cpc": 0,
   "cpm": 36.222222,
   "reach": 43,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162003620229",
@@ -5287,8 +5124,8 @@
   "cpc": 0,
   "cpm": 0,
   "reach": 1,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162005180229",
@@ -5305,8 +5142,8 @@
   "cpc": 3.57,
   "cpm": 37.978723,
   "reach": 88,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162006040229",
@@ -5328,8 +5165,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 26.2,
   "roas": 1.0711365494685199,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162011410229",
@@ -5346,8 +5183,8 @@
   "cpc": 2.5,
   "cpm": 26.041667,
   "reach": 93,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162016510229",
@@ -5364,8 +5201,8 @@
   "cpc": 0,
   "cpm": 14.090909,
   "reach": 22,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162022040229",
@@ -5382,8 +5219,8 @@
   "cpc": 0.793333,
   "cpm": 23.8,
   "reach": 93,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162097240229",
@@ -5400,8 +5237,8 @@
   "cpc": 0,
   "cpm": 6.875,
   "reach": 16,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162407200229",
@@ -5418,8 +5255,8 @@
   "cpc": 0.813333,
   "cpm": 38.730159,
   "reach": 49,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162448240229",
@@ -5441,8 +5278,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 12.25,
   "roas": 0.101794914409174,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162449210229",
@@ -5464,8 +5301,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 173.06,
   "roas": 0.9556574079187145,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162451010229",
@@ -5487,8 +5324,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 173.06,
   "roas": 1.0353574633562668,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162452820229",
@@ -5510,8 +5347,8 @@
   "purchase_conversions": 5,
   "purchase_conversion_value": 313.89,
   "roas": 1.5938356859957348,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162454680229",
@@ -5533,8 +5370,8 @@
   "purchase_conversions": 12,
   "purchase_conversion_value": 489.37,
   "roas": 0.9176433085188173,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162455790229",
@@ -5556,8 +5393,8 @@
   "purchase_conversions": 10,
   "purchase_conversion_value": 567.89,
   "roas": 0.9988040170955202,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162456840229",
@@ -5579,8 +5416,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 66.35,
   "roas": 0.5275083479090475,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162458720229",
@@ -5602,8 +5439,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 92.35,
   "roas": 0.7295781324063833,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162460620229",
@@ -5620,8 +5457,8 @@
   "cpc": 3.512292,
   "cpm": 58.885784,
   "reach": 1730,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162538800229",
@@ -5638,8 +5475,8 @@
   "cpc": 1.27,
   "cpm": 37.352941,
   "reach": 31,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162539950229",
@@ -5661,8 +5498,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 50.75,
   "roas": 0.29376012965964343,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162543070229",
@@ -5679,8 +5516,8 @@
   "cpc": 0.805,
   "cpm": 29.814815,
   "reach": 52,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162543470229",
@@ -5702,8 +5539,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 123.7,
   "roas": 0.6803057801242919,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162558610229",
@@ -5720,8 +5557,8 @@
   "cpc": 2.422969,
   "cpm": 64.424595,
   "reach": 1528,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253162626540229",
@@ -5738,8 +5575,8 @@
   "cpc": 0,
   "cpm": 36.842105,
   "reach": 54,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166790750229",
@@ -5756,8 +5593,8 @@
   "cpc": 2.758182,
   "cpm": 34.360136,
   "reach": 778,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166791780229",
@@ -5774,8 +5611,8 @@
   "cpc": 2.66,
   "cpm": 20.151515,
   "reach": 108,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166792280229",
@@ -5797,8 +5634,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 69.2,
   "roas": 0.6028399686383831,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166793030229",
@@ -5820,8 +5657,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 40.15,
   "roas": 0.6425028004480716,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166793730229",
@@ -5843,8 +5680,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 110.08,
   "roas": 1.3246690734055355,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166794670229",
@@ -5861,8 +5698,8 @@
   "cpc": 1.767407,
   "cpm": 25.725067,
   "reach": 1440,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166795690229",
@@ -5884,8 +5721,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 50.75,
   "roas": 0.49195424583171776,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166795930229",
@@ -5902,8 +5739,8 @@
   "cpc": 2.697778,
   "cpm": 33.816156,
   "reach": 535,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166827260229",
@@ -5925,8 +5762,8 @@
   "purchase_conversions": 11,
   "purchase_conversion_value": 638.12,
   "roas": 1.2339405190083923,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166827300229",
@@ -5943,8 +5780,8 @@
   "cpc": 1.01,
   "cpm": 38.77836,
   "reach": 1026,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166827420229",
@@ -5961,8 +5798,8 @@
   "cpc": 0,
   "cpm": 20,
   "reach": 2,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166827440229",
@@ -5979,8 +5816,8 @@
   "cpc": 1.475,
   "cpm": 18.209877,
   "reach": 136,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166827500229",
@@ -5997,8 +5834,8 @@
   "cpc": 0.478409,
   "cpm": 27.552356,
   "reach": 1119,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166831500229",
@@ -6015,8 +5852,8 @@
   "cpc": 0,
   "cpm": 18.4,
   "reach": 49,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166831530229",
@@ -6038,8 +5875,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 26.2,
   "roas": 1.2505966587112172,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166831570229",
@@ -6056,8 +5893,8 @@
   "cpc": 7.94,
   "cpm": 19.702233,
   "reach": 350,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166831610229",
@@ -6074,8 +5911,8 @@
   "cpc": 0.813333,
   "cpm": 18.673469,
   "reach": 335,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166831690229",
@@ -6092,8 +5929,8 @@
   "cpc": 1.510741,
   "cpm": 28.16989,
   "reach": 1301,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166832860229",
@@ -6115,8 +5952,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 69.2,
   "roas": 0.7269671183947894,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166832900229",
@@ -6133,8 +5970,8 @@
   "cpc": 0,
   "cpm": 27.8125,
   "reach": 29,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166832920229",
@@ -6156,8 +5993,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 121.5,
   "roas": 5.075187969924812,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166832940229",
@@ -6179,8 +6016,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 121.5,
   "roas": 2.94831351613686,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166832960229",
@@ -6197,8 +6034,8 @@
   "cpc": 0,
   "cpm": 28.035714,
   "reach": 94,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166834190229",
@@ -6215,8 +6052,8 @@
   "cpc": 2.000172,
   "cpm": 19.064914,
   "reach": 4013,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166834200229",
@@ -6233,8 +6070,8 @@
   "cpc": 2.0925,
   "cpm": 30.885609,
   "reach": 227,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166834220229",
@@ -6256,8 +6093,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 72.53,
   "roas": 1.4274749065144656,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166834240229",
@@ -6279,8 +6116,8 @@
   "purchase_conversions": 5,
   "purchase_conversion_value": 197.4,
   "roas": 1.1066883444525424,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166834270229",
@@ -6297,8 +6134,8 @@
   "cpc": 0.93625,
   "cpm": 22.69697,
   "reach": 268,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166836240229",
@@ -6315,8 +6152,8 @@
   "cpc": 2.351667,
   "cpm": 31.203008,
   "reach": 1675,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166836270229",
@@ -6338,8 +6175,8 @@
   "purchase_conversions": 8,
   "purchase_conversion_value": 380.09,
   "roas": 1.288746482216119,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166836280229",
@@ -6361,8 +6198,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 83.39,
   "roas": 0.6795697172194606,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166836320229",
@@ -6379,8 +6216,8 @@
   "cpc": 2.195,
   "cpm": 29.662162,
   "reach": 135,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166836430229",
@@ -6397,8 +6234,8 @@
   "cpc": 2.28,
   "cpm": 36.382979,
   "reach": 159,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166837360229",
@@ -6415,8 +6252,8 @@
   "cpc": 1.325806,
   "cpm": 33.118453,
   "reach": 1059,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166837400229",
@@ -6433,8 +6270,8 @@
   "cpc": 3.386667,
   "cpm": 19.563543,
   "reach": 1068,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166837430229",
@@ -6451,8 +6288,8 @@
   "cpc": 17.28,
   "cpm": 25.752608,
   "reach": 990,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166837470229",
@@ -6469,8 +6306,8 @@
   "cpc": 1.543333,
   "cpm": 17.945736,
   "reach": 228,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166838660229",
@@ -6492,8 +6329,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 50.75,
   "roas": 0.7845107435461431,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166838690229",
@@ -6515,8 +6352,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 12.25,
   "roas": 0.08269204806264345,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166838700229",
@@ -6533,8 +6370,8 @@
   "cpc": 2.18,
   "cpm": 29.710392,
   "reach": 448,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166838750229",
@@ -6551,8 +6388,8 @@
   "cpc": 0,
   "cpm": 42.391304,
   "reach": 40,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253166838990229",
@@ -6569,8 +6406,8 @@
   "cpc": 2.700889,
   "cpm": 31.084399,
   "reach": 2553,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253255224060229",
@@ -6592,8 +6429,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 26.2,
   "roas": 0.6284480690813145,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253378215390229",
@@ -6615,8 +6452,8 @@
   "purchase_conversions": 43,
   "purchase_conversion_value": 2873.17,
   "roas": 3.7248107239162,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253378215570229",
@@ -6638,8 +6475,8 @@
   "purchase_conversions": 20,
   "purchase_conversion_value": 1437.51,
   "roas": 5.524634896233667,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253381384100229",
@@ -6661,8 +6498,8 @@
   "purchase_conversions": 22,
   "purchase_conversion_value": 1635.71,
   "roas": 1.8569677016518136,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253398893890229",
@@ -6679,8 +6516,8 @@
   "cpc": 0,
   "cpm": 16.666667,
   "reach": 3,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253398899230229",
@@ -6702,8 +6539,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 186.91,
   "roas": 0.8697129030757061,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253398905660229",
@@ -6720,8 +6557,8 @@
   "cpc": 2.03,
   "cpm": 40.872483,
   "reach": 143,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253398910140229",
@@ -6743,8 +6580,8 @@
   "purchase_conversions": 4,
   "purchase_conversion_value": 288,
   "roas": 0.7852332524470377,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253398913190229",
@@ -6761,8 +6598,8 @@
   "cpc": 0.402857,
   "cpm": 41.470588,
   "reach": 67,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253398913800229",
@@ -6779,8 +6616,8 @@
   "cpc": 0,
   "cpm": 0,
   "reach": 1,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253398914810229",
@@ -6802,8 +6639,8 @@
   "purchase_conversions": 6,
   "purchase_conversion_value": 297.75,
   "roas": 0.713207818338603,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253398917770229",
@@ -6825,8 +6662,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 50.75,
   "roas": 0.30460356521217213,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253398921880229",
@@ -6848,8 +6685,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 12.25,
   "roas": 1.0976702508960574,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253398922890229",
@@ -6871,8 +6708,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 156.23,
   "roas": 181.6627906976744,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253398923570229",
@@ -6894,8 +6731,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 12.25,
   "roas": 3.4702549575070822,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253398925070229",
@@ -6912,8 +6749,8 @@
   "cpc": 2.098814,
   "cpm": 59.821256,
   "reach": 1337,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253398925800229",
@@ -6935,8 +6772,8 @@
   "purchase_conversions": 5,
   "purchase_conversion_value": 706.25,
   "roas": 1.9555586321473073,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253398926890229",
@@ -6958,8 +6795,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 40.15,
   "roas": 0.2247159567918509,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253401215970229",
@@ -6976,8 +6813,8 @@
   "cpc": 3.176415,
   "cpm": 10.358725,
   "reach": 14577,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253401217930229",
@@ -6994,8 +6831,8 @@
   "cpc": 2.5306,
   "cpm": 13.965784,
   "reach": 7594,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253401219060229",
@@ -7014,8 +6851,8 @@
   "reach": 28642,
   "purchase_conversions": 2,
   "purchase_conversion_value": 310.86,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253401219660229",
@@ -7034,8 +6871,8 @@
   "reach": 28982,
   "purchase_conversions": 2,
   "purchase_conversion_value": 228.38,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253401220400229",
@@ -7054,8 +6891,8 @@
   "reach": 34147,
   "purchase_conversions": 1,
   "purchase_conversion_value": 83.39,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253401221190229",
@@ -7072,8 +6909,8 @@
   "cpc": 1.543367,
   "cpm": 16.838297,
   "reach": 16920,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253401221690229",
@@ -7090,8 +6927,8 @@
   "cpc": 1.036791,
   "cpm": 7.837652,
   "reach": 22324,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253404070000229",
@@ -7113,8 +6950,8 @@
   "purchase_conversions": 14,
   "purchase_conversion_value": 1667.88,
   "roas": 1.6340230425581943,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253405562610229",
@@ -7131,8 +6968,8 @@
   "cpc": 0,
   "cpm": 32.978723,
   "reach": 26,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253405563440229",
@@ -7154,8 +6991,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 188,
   "roas": 0.7576978881186522,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253405564400229",
@@ -7177,8 +7014,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 122.33,
   "roas": 2.085763000852515,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253405565420229",
@@ -7195,8 +7032,8 @@
   "cpc": 2.602051,
   "cpm": 65.555556,
   "reach": 1362,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253405565910229",
@@ -7218,8 +7055,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 26.2,
   "roas": 0.2645930115128257,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253405567060229",
@@ -7241,8 +7078,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 66.35,
   "roas": 0.5477586064558738,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253405567760229",
@@ -7259,8 +7096,8 @@
   "cpc": 0.574783,
   "cpm": 38.882353,
   "reach": 744,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253405568280229",
@@ -7282,8 +7119,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 284.15,
   "roas": 1.1518505006283188,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253405569230229",
@@ -7305,8 +7142,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 215.83,
   "roas": 1.038892900120337,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253405570960229",
@@ -7328,8 +7165,8 @@
   "purchase_conversions": 8,
   "purchase_conversion_value": 647.45,
   "roas": 1.5928212950206653,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253405572520229",
@@ -7346,8 +7183,8 @@
   "cpc": 3.268,
   "cpm": 68.547457,
   "reach": 1056,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253405573310229",
@@ -7369,8 +7206,8 @@
   "purchase_conversions": 39,
   "purchase_conversion_value": 3510.81,
   "roas": 3.5647083908699537,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253405575700229",
@@ -7392,8 +7229,8 @@
   "purchase_conversions": 9,
   "purchase_conversion_value": 712.08,
   "roas": 2.150454504273246,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253405577380229",
@@ -7415,8 +7252,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 201.05,
   "roas": 1.630047024485163,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253405579570229",
@@ -7438,8 +7275,8 @@
   "purchase_conversions": 58,
   "purchase_conversion_value": 6527.11,
   "roas": 3.480011729579868,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253405580470229",
@@ -7456,8 +7293,8 @@
   "cpc": 0,
   "cpm": 14,
   "reach": 5,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253405583000229",
@@ -7474,8 +7311,8 @@
   "cpc": 2.234688,
   "cpm": 63.962433,
   "reach": 996,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253405586710229",
@@ -7492,8 +7329,8 @@
   "cpc": 5.434,
   "cpm": 50.97561,
   "reach": 448,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253405587760229",
@@ -7510,8 +7347,8 @@
   "cpc": 4.278182,
   "cpm": 63.831807,
   "reach": 2714,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253412592580229",
@@ -7533,8 +7370,8 @@
   "purchase_conversions": 16,
   "purchase_conversion_value": 1601.67,
   "roas": 3.178042779475376,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253412593740229",
@@ -7556,8 +7393,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 42.15,
   "roas": 0.4466461799300625,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253412594630229",
@@ -7579,8 +7416,8 @@
   "purchase_conversions": 10,
   "purchase_conversion_value": 957.41,
   "roas": 6.806554813024314,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253412595320229",
@@ -7602,8 +7439,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 114.8,
   "roas": 1.312299954275263,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253414567400229",
@@ -7625,8 +7462,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 428.9,
   "roas": 3.09340064911648,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253414567660229",
@@ -7643,8 +7480,8 @@
   "cpc": 4.138261,
   "cpm": 59.974795,
   "reach": 1454,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253414568490229",
@@ -7666,8 +7503,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 344.07,
   "roas": 1.449997892873699,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253414569040229",
@@ -7689,8 +7526,8 @@
   "purchase_conversions": 5,
   "purchase_conversion_value": 298.79,
   "roas": 1.39608447808616,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253414570590229",
@@ -7712,8 +7549,8 @@
   "purchase_conversions": 7,
   "purchase_conversion_value": 600.72,
   "roas": 1.9558507521000197,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253414571250229",
@@ -7735,8 +7572,8 @@
   "purchase_conversions": 4,
   "purchase_conversion_value": 404.46,
   "roas": 1.5701696494429132,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253414620290229",
@@ -7758,8 +7595,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 148.51,
   "roas": 1.3439819004524887,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253414620790229",
@@ -7776,8 +7613,8 @@
   "cpc": 3.495476,
   "cpm": 53.443757,
   "reach": 2492,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253414621590229",
@@ -7794,8 +7631,8 @@
   "cpc": 3.276724,
   "cpm": 52.111324,
   "reach": 3378,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253414622280229",
@@ -7812,8 +7649,8 @@
   "cpc": 3.141364,
   "cpm": 35.242223,
   "reach": 1735,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253414653320229",
@@ -7835,8 +7672,8 @@
   "purchase_conversions": 4,
   "purchase_conversion_value": 301.26,
   "roas": 2.2206988058381247,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253414653450229",
@@ -7853,8 +7690,8 @@
   "cpc": 3.247879,
   "cpm": 40.629265,
   "reach": 2520,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253414653640229",
@@ -7871,8 +7708,8 @@
   "cpc": 2.8318,
   "cpm": 34.109853,
   "reach": 3700,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253414653750229",
@@ -7894,8 +7731,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 114.76,
   "roas": 0.6463895460177989,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253414655480229",
@@ -7917,8 +7754,8 @@
   "purchase_conversions": 6,
   "purchase_conversion_value": 591.58,
   "roas": 2.113389539868534,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253417374560229",
@@ -7940,8 +7777,8 @@
   "purchase_conversions": 6,
   "purchase_conversion_value": 577.1,
   "roas": 1.723406796870334,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253417386540229",
@@ -7963,8 +7800,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 76.65,
   "roas": 0.5745877061469266,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253417407670229",
@@ -7986,8 +7823,8 @@
   "purchase_conversions": 5,
   "purchase_conversion_value": 425.03,
   "roas": 2.7449625419788166,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253417411430229",
@@ -8009,8 +7846,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 181.89,
   "roas": 0.8882648825511549,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253417413060229",
@@ -8032,8 +7869,8 @@
   "purchase_conversions": 7,
   "purchase_conversion_value": 549.67,
   "roas": 2.3661056347122376,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253417413840229",
@@ -8055,8 +7892,8 @@
   "purchase_conversions": 43,
   "purchase_conversion_value": 4131.1,
   "roas": 2.456969869987748,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253417545620229",
@@ -8078,8 +7915,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 436.01,
   "roas": 2.022028474702036,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253417546720229",
@@ -8101,8 +7938,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 87.29,
   "roas": 0.34486981944609063,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253417623170229",
@@ -8119,8 +7956,8 @@
   "cpc": 2.318462,
   "cpm": 66.096491,
   "reach": 411,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253417625590229",
@@ -8142,8 +7979,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 101,
   "roas": 0.8632478632478633,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253417768330229",
@@ -8165,8 +8002,8 @@
   "purchase_conversions": 5,
   "purchase_conversion_value": 412.87,
   "roas": 0.8584468239941783,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253417768900229",
@@ -8188,8 +8025,8 @@
   "purchase_conversions": 6,
   "purchase_conversion_value": 452.86,
   "roas": 1.5150886584141856,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253418166170229",
@@ -8206,8 +8043,8 @@
   "cpc": 0,
   "cpm": 85.625,
   "reach": 45,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253418169960229",
@@ -8224,8 +8061,8 @@
   "cpc": 4.221667,
   "cpm": 83.874172,
   "reach": 556,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253423430540229",
@@ -8247,8 +8084,8 @@
   "purchase_conversions": 6,
   "purchase_conversion_value": 855.77,
   "roas": 2.0339156268568033,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253423432380229",
@@ -8270,8 +8107,8 @@
   "purchase_conversions": 12,
   "purchase_conversion_value": 892.59,
   "roas": 1.2188857025809097,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253423435810229",
@@ -8293,8 +8130,8 @@
   "purchase_conversions": 8,
   "purchase_conversion_value": 588.9,
   "roas": 1.950258312359253,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253423438200229",
@@ -8316,8 +8153,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 80.2,
   "roas": 0.7191535150645625,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253424716060229",
@@ -8339,8 +8176,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 267.29,
   "roas": 1.4448108108108109,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253424721940229",
@@ -8357,8 +8194,8 @@
   "cpc": 3.0545,
   "cpm": 61.243108,
   "reach": 1392,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253424722530229",
@@ -8380,8 +8217,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 221.93,
   "roas": 0.8965057564128459,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253424726060229",
@@ -8398,8 +8235,8 @@
   "cpc": 20.255,
   "cpm": 47.491208,
   "reach": 692,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253432345340229",
@@ -8416,8 +8253,8 @@
   "cpc": 3.862857,
   "cpm": 62.018349,
   "reach": 431,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253432345500229",
@@ -8439,8 +8276,8 @@
   "purchase_conversions": 4,
   "purchase_conversion_value": 414.96,
   "roas": 1.3842612669713448,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253432346900229",
@@ -8462,8 +8299,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 202.55,
   "roas": 5.086639879457559,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253432715710229",
@@ -8485,8 +8322,8 @@
   "purchase_conversions": 4,
   "purchase_conversion_value": 384.11,
   "roas": 1.1549401647723856,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253432716370229",
@@ -8503,8 +8340,8 @@
   "cpc": 13.393333,
   "cpm": 66.633499,
   "reach": 567,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253432814400229",
@@ -8526,8 +8363,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 106.5,
   "roas": 0.618359170876154,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253433052490229",
@@ -8544,8 +8381,8 @@
   "cpc": 3.876818,
   "cpm": 57.90224,
   "reach": 1311,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253433053710229",
@@ -8567,8 +8404,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 72.2,
   "roas": 0.45557799091368,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253433125350229",
@@ -8590,8 +8427,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 161.54,
   "roas": 1.1494236516294294,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253433139740229",
@@ -8613,8 +8450,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 190.55,
   "roas": 1.3698777857656363,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253434274350229",
@@ -8631,8 +8468,8 @@
   "cpc": 1.826494,
   "cpm": 29.702218,
   "reach": 4164,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253434274450229",
@@ -8654,8 +8491,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 163.26,
   "roas": 0.9417940582636285,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253434281060229",
@@ -8672,8 +8509,8 @@
   "cpc": 3.750333,
   "cpm": 44.417687,
   "reach": 1992,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253434410150229",
@@ -8695,8 +8532,8 @@
   "purchase_conversions": 7,
   "purchase_conversion_value": 425.85,
   "roas": 1.2769881252249011,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253434410650229",
@@ -8713,8 +8550,8 @@
   "cpc": 4.289,
   "cpm": 58.753425,
   "reach": 1749,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253434411080229",
@@ -8731,8 +8568,8 @@
   "cpc": 1.740519,
   "cpm": 35.483188,
   "reach": 1648,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253434411480229",
@@ -8754,8 +8591,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 50.75,
   "roas": 0.24460188933873145,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253434468720229",
@@ -8777,8 +8614,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 220.26,
   "roas": 0.8675068924773532,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253435338410229",
@@ -8795,8 +8632,8 @@
   "cpc": 1.5108,
   "cpm": 20.867403,
   "reach": 804,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253435892930229",
@@ -8813,8 +8650,8 @@
   "cpc": 2.59125,
   "cpm": 26.61104,
   "reach": 607,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253435894190229",
@@ -8836,8 +8673,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 89.25,
   "roas": 1.5308747855917668,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253436531990229",
@@ -8854,8 +8691,8 @@
   "cpc": 0.887727,
   "cpm": 54.553073,
   "reach": 291,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253436532860229",
@@ -8877,8 +8714,8 @@
   "purchase_conversions": 20,
   "purchase_conversion_value": 1376.59,
   "roas": 2.0325271674935035,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253436729950229",
@@ -8895,8 +8732,8 @@
   "cpc": 0,
   "cpm": 24.647887,
   "reach": 65,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253436846980229",
@@ -8918,8 +8755,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 150.2,
   "roas": 0.8613373093244637,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253437171920229",
@@ -8936,8 +8773,8 @@
   "cpc": 2.7025,
   "cpm": 43.853955,
   "reach": 420,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253437711900229",
@@ -8959,8 +8796,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 26.2,
   "roas": 0.25377760557923285,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253441511610229",
@@ -8982,8 +8819,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 132.75,
   "roas": 0.44867678372258085,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253441536660229",
@@ -9005,8 +8842,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 274.78,
   "roas": 1.4249118440157642,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253441686500229",
@@ -9023,8 +8860,8 @@
   "cpc": 1.302716,
   "cpm": 47.467386,
   "reach": 1952,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253441700020229",
@@ -9041,8 +8878,8 @@
   "cpc": 3.618333,
   "cpm": 32.210682,
   "reach": 571,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253499740300229",
@@ -9064,8 +8901,8 @@
   "purchase_conversions": 18,
   "purchase_conversion_value": 1002.22,
   "roas": 2.962343343580043,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253499746490229",
@@ -9087,8 +8924,8 @@
   "purchase_conversions": 14,
   "purchase_conversion_value": 508.15,
   "roas": 1.5879191275272648,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253499750080229",
@@ -9110,8 +8947,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 128.77,
   "roas": 1.1312483528068173,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253499754400229",
@@ -9133,8 +8970,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 52.45,
   "roas": 0.44295245334008954,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253499758210229",
@@ -9156,8 +8993,8 @@
   "purchase_conversions": 5,
   "purchase_conversion_value": 371.78,
   "roas": 2.2629496621827254,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253499763120229",
@@ -9167,20 +9004,20 @@
   "campaign_id": "120252844219570229",
   "campaign_name": "#2 MULTI_ASC_TOM_Broad_All Cust Excl",
   "account_id": "act_2157906551266386",
-  "impressions": 7464,
+  "impressions": 7499,
   "clicks": 215,
-  "spend": 202.49,
-  "ctr": 2.880493,
-  "cpc": 0.941814,
-  "cpm": 27.128885,
-  "reach": 3783,
+  "spend": 203.7,
+  "ctr": 2.867049,
+  "cpc": 0.947442,
+  "cpm": 27.163622,
+  "reach": 3787,
   "conversions": 4,
   "conversion_value": 339.36,
   "purchase_conversions": 4,
   "purchase_conversion_value": 339.36,
-  "roas": 1.675934614055015,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "roas": 1.665979381443299,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253499764720229",
@@ -9202,8 +9039,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 13.95,
   "roas": 0.1649326081816032,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253499768070229",
@@ -9225,8 +9062,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 78.9,
   "roas": 0.6887220670391062,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253499770270229",
@@ -9248,8 +9085,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 66.37,
   "roas": 0.39657026768642445,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253554737000229",
@@ -9271,8 +9108,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 29,
   "roas": 0.25946139393397155,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253554743900229",
@@ -9289,8 +9126,8 @@
   "cpc": 1.386494,
   "cpm": 20.511047,
   "reach": 3886,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253554750790229",
@@ -9307,8 +9144,8 @@
   "cpc": 2.012,
   "cpm": 25.024876,
   "reach": 333,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253554754930229",
@@ -9325,8 +9162,8 @@
   "cpc": 1.200353,
   "cpm": 18.883953,
   "reach": 3743,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253554858470229",
@@ -9343,8 +9180,8 @@
   "cpc": 1.187654,
   "cpm": 29.545455,
   "reach": 2445,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253554860410229",
@@ -9366,8 +9203,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 22.81,
   "roas": 2.0888278388278385,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253554861430229",
@@ -9384,8 +9221,8 @@
   "cpc": 0.584286,
   "cpm": 24.99618,
   "reach": 979,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253631364690229",
@@ -9402,8 +9239,8 @@
   "cpc": 1.82,
   "cpm": 41.363636,
   "reach": 33,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253631365190229",
@@ -9420,8 +9257,8 @@
   "cpc": 0,
   "cpm": 22.5,
   "reach": 8,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253631367820229",
@@ -9443,8 +9280,8 @@
   "purchase_conversions": 35,
   "purchase_conversion_value": 2243.73,
   "roas": 4.709760705289673,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253636345380229",
@@ -9466,8 +9303,8 @@
   "purchase_conversions": 13,
   "purchase_conversion_value": 838.01,
   "roas": 6.675242950454038,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253646732520229",
@@ -9484,8 +9321,8 @@
   "cpc": 0,
   "cpm": 37.5,
   "reach": 4,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253673141150229",
@@ -9502,8 +9339,8 @@
   "cpc": 0.745833,
   "cpm": 25.792507,
   "reach": 309,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253673141820229",
@@ -9520,8 +9357,8 @@
   "cpc": 1.865758,
   "cpm": 25.410648,
   "reach": 1862,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253673142830229",
@@ -9538,8 +9375,8 @@
   "cpc": 0,
   "cpm": 33.846154,
   "reach": 26,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253673469800229",
@@ -9561,8 +9398,8 @@
   "purchase_conversions": 4,
   "purchase_conversion_value": 226.91,
   "roas": 1.946221802899048,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253681177700229",
@@ -9579,8 +9416,8 @@
   "cpc": 0.5425,
   "cpm": 24.111111,
   "reach": 85,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253681177970229",
@@ -9602,8 +9439,8 @@
   "purchase_conversions": 3,
   "purchase_conversion_value": 138.34,
   "roas": 1.3822941646682654,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253681178210229",
@@ -9620,8 +9457,8 @@
   "cpc": 0.363636,
   "cpm": 28.368794,
   "reach": 127,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253681178540229",
@@ -9638,8 +9475,8 @@
   "cpc": 1.12,
   "cpm": 18.360656,
   "reach": 53,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253694255610229",
@@ -9649,15 +9486,15 @@
   "campaign_id": "120253031041620229",
   "campaign_name": "#1 MULTI_ASC_TOF_Broad_Hard Excl (100% COLD \u00b7 never seen us)",
   "account_id": "act_2157906551266386",
-  "impressions": 1417,
-  "clicks": 39,
-  "spend": 25.53,
-  "ctr": 2.752294,
-  "cpc": 0.654615,
-  "cpm": 18.016937,
-  "reach": 1198,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 1492,
+  "clicks": 41,
+  "spend": 26.93,
+  "ctr": 2.747989,
+  "cpc": 0.656829,
+  "cpm": 18.049598,
+  "reach": 1242,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253695990170229",
@@ -9674,8 +9511,8 @@
   "cpc": 8.963333,
   "cpm": 44.630705,
   "reach": 1014,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253695990370229",
@@ -9692,8 +9529,8 @@
   "cpc": 4.699048,
   "cpm": 88.264759,
   "reach": 951,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253695990540229",
@@ -9710,8 +9547,8 @@
   "cpc": 2.897143,
   "cpm": 69.931034,
   "reach": 499,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253695990800229",
@@ -9733,8 +9570,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 23.81,
   "roas": 0.19869815572060417,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253695991020229",
@@ -9756,8 +9593,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 28.4,
   "roas": 0.1767378181591885,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253695991380229",
@@ -9767,15 +9604,15 @@
   "campaign_id": "120253031041620229",
   "campaign_name": "#1 MULTI_ASC_TOF_Broad_Hard Excl (100% COLD \u00b7 never seen us)",
   "account_id": "act_2157906551266386",
-  "impressions": 363,
+  "impressions": 366,
   "clicks": 3,
-  "spend": 19.21,
-  "ctr": 0.826446,
-  "cpc": 6.403333,
-  "cpm": 52.92011,
-  "reach": 278,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "spend": 19.24,
+  "ctr": 0.819672,
+  "cpc": 6.413333,
+  "cpm": 52.568306,
+  "reach": 280,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253695991720229",
@@ -9785,20 +9622,20 @@
   "campaign_id": "120253031041620229",
   "campaign_name": "#1 MULTI_ASC_TOF_Broad_Hard Excl (100% COLD \u00b7 never seen us)",
   "account_id": "act_2157906551266386",
-  "impressions": 3257,
+  "impressions": 3277,
   "clicks": 52,
-  "spend": 154,
-  "ctr": 1.596561,
-  "cpc": 2.961538,
-  "cpm": 47.282776,
-  "reach": 2227,
+  "spend": 154.42,
+  "ctr": 1.586817,
+  "cpc": 2.969615,
+  "cpm": 47.122368,
+  "reach": 2243,
   "conversions": 1,
   "conversion_value": 79.9,
   "purchase_conversions": 1,
   "purchase_conversion_value": 79.9,
-  "roas": 0.5188311688311689,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "roas": 0.5174200233130424,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253695992390229",
@@ -9808,15 +9645,15 @@
   "campaign_id": "120253031041620229",
   "campaign_name": "#1 MULTI_ASC_TOF_Broad_Hard Excl (100% COLD \u00b7 never seen us)",
   "account_id": "act_2157906551266386",
-  "impressions": 2488,
-  "clicks": 60,
-  "spend": 76.38,
-  "ctr": 2.411576,
-  "cpc": 1.273,
-  "cpm": 30.699357,
-  "reach": 1597,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 3067,
+  "clicks": 73,
+  "spend": 94.43,
+  "ctr": 2.380176,
+  "cpc": 1.293562,
+  "cpm": 30.789045,
+  "reach": 1936,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253695992550229",
@@ -9833,8 +9670,8 @@
   "cpc": 5.46,
   "cpm": 37.841584,
   "reach": 881,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253695992850229",
@@ -9851,8 +9688,8 @@
   "cpc": 6.248,
   "cpm": 32.239422,
   "reach": 823,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253695993090229",
@@ -9869,8 +9706,8 @@
   "cpc": 3.187692,
   "cpm": 38.158379,
   "reach": 864,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253695993240229",
@@ -9887,8 +9724,8 @@
   "cpc": 2.562174,
   "cpm": 36.020782,
   "reach": 1305,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253696331960229",
@@ -9910,8 +9747,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 59.63,
   "roas": 0.557393905402879,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253706962160229",
@@ -9921,15 +9758,15 @@
   "campaign_id": "120253031041620229",
   "campaign_name": "#1 MULTI_ASC_TOF_Broad_Hard Excl (100% COLD \u00b7 never seen us)",
   "account_id": "act_2157906551266386",
-  "impressions": 250,
+  "impressions": 261,
   "clicks": 3,
-  "spend": 10.63,
-  "ctr": 1.2,
-  "cpc": 3.543333,
-  "cpm": 42.52,
-  "reach": 208,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "spend": 10.86,
+  "ctr": 1.149425,
+  "cpc": 3.62,
+  "cpm": 41.609195,
+  "reach": 217,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253707045780229",
@@ -9946,8 +9783,8 @@
   "cpc": 0.136917,
   "cpm": 19.056738,
   "reach": 5051,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253707289060229",
@@ -9964,8 +9801,8 @@
   "cpc": 1.231212,
   "cpm": 32.739726,
   "reach": 1018,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253707592020229",
@@ -9975,15 +9812,15 @@
   "campaign_id": "120253031041620229",
   "campaign_name": "#1 MULTI_ASC_TOF_Broad_Hard Excl (100% COLD \u00b7 never seen us)",
   "account_id": "act_2157906551266386",
-  "impressions": 327,
+  "impressions": 332,
   "clicks": 5,
-  "spend": 5.28,
-  "ctr": 1.529052,
-  "cpc": 1.056,
-  "cpm": 16.146789,
-  "reach": 284,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "spend": 5.3,
+  "ctr": 1.506024,
+  "cpc": 1.06,
+  "cpm": 15.963855,
+  "reach": 286,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253707625150229",
@@ -10000,8 +9837,8 @@
   "cpc": 2.073913,
   "cpm": 29.192166,
   "reach": 1162,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253708268600229",
@@ -10018,8 +9855,8 @@
   "cpc": 1.01,
   "cpm": 26.578947,
   "reach": 35,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253708291070229",
@@ -10036,8 +9873,8 @@
   "cpc": 8.46,
   "cpm": 31.567164,
   "reach": 243,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253708699580229",
@@ -10059,8 +9896,8 @@
   "purchase_conversions": 2,
   "purchase_conversion_value": 52.8,
   "roas": 0.5060864564363079,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253710027920229",
@@ -10077,8 +9914,8 @@
   "cpc": 1.328,
   "cpm": 35.256637,
   "reach": 967,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253710647230229",
@@ -10095,8 +9932,8 @@
   "cpc": 4.588889,
   "cpm": 57.123098,
   "reach": 563,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253716260710229",
@@ -10113,8 +9950,8 @@
   "cpc": 2.4225,
   "cpm": 26.731034,
   "reach": 560,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253717800650229",
@@ -10131,8 +9968,8 @@
   "cpc": 2.693333,
   "cpm": 23.352601,
   "reach": 1406,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253717801250229",
@@ -10149,8 +9986,8 @@
   "cpc": 4.019,
   "cpm": 35.756228,
   "reach": 982,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253717807120229",
@@ -10167,8 +10004,8 @@
   "cpc": 5.752857,
   "cpm": 54.272237,
   "reach": 682,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253718550090229",
@@ -10178,20 +10015,20 @@
   "campaign_id": "120253031041620229",
   "campaign_name": "#1 MULTI_ASC_TOF_Broad_Hard Excl (100% COLD \u00b7 never seen us)",
   "account_id": "act_2157906551266386",
-  "impressions": 3895,
+  "impressions": 3963,
   "clicks": 47,
-  "spend": 101.15,
-  "ctr": 1.206675,
-  "cpc": 2.152128,
-  "cpm": 25.969191,
-  "reach": 3582,
+  "spend": 102.75,
+  "ctr": 1.18597,
+  "cpc": 2.18617,
+  "cpm": 25.927328,
+  "reach": 3659,
   "conversions": 1,
   "conversion_value": 41.85,
   "purchase_conversions": 1,
   "purchase_conversion_value": 41.85,
-  "roas": 0.41374196737518537,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "roas": 0.4072992700729927,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253718752120229",
@@ -10201,15 +10038,15 @@
   "campaign_id": "120253031041620229",
   "campaign_name": "#1 MULTI_ASC_TOF_Broad_Hard Excl (100% COLD \u00b7 never seen us)",
   "account_id": "act_2157906551266386",
-  "impressions": 51,
+  "impressions": 56,
   "clicks": 0,
-  "spend": 2.05,
+  "spend": 2.33,
   "ctr": 0,
   "cpc": 0,
-  "cpm": 40.196078,
-  "reach": 45,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "cpm": 41.607143,
+  "reach": 50,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253718860800229",
@@ -10219,20 +10056,20 @@
   "campaign_id": "120253031041620229",
   "campaign_name": "#1 MULTI_ASC_TOF_Broad_Hard Excl (100% COLD \u00b7 never seen us)",
   "account_id": "act_2157906551266386",
-  "impressions": 212,
-  "clicks": 3,
-  "spend": 7.81,
-  "ctr": 1.415094,
-  "cpc": 2.603333,
-  "cpm": 36.839623,
-  "reach": 173,
+  "impressions": 221,
+  "clicks": 4,
+  "spend": 7.94,
+  "ctr": 1.809955,
+  "cpc": 1.985,
+  "cpm": 35.927602,
+  "reach": 181,
   "conversions": 1,
   "conversion_value": 25.9,
   "purchase_conversions": 1,
   "purchase_conversion_value": 25.9,
-  "roas": 3.3162612035851473,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "roas": 3.2619647355163726,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253718862490229",
@@ -10249,8 +10086,8 @@
   "cpc": 2.1896,
   "cpm": 43.306962,
   "reach": 803,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253718974340229",
@@ -10267,8 +10104,8 @@
   "cpc": 1.402414,
   "cpm": 19.375893,
   "reach": 1610,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253719004990229",
@@ -10285,8 +10122,8 @@
   "cpc": 1.444643,
   "cpm": 20.104374,
   "reach": 1739,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253719167880229",
@@ -10296,15 +10133,15 @@
   "campaign_id": "120253031041620229",
   "campaign_name": "#1 MULTI_ASC_TOF_Broad_Hard Excl (100% COLD \u00b7 never seen us)",
   "account_id": "act_2157906551266386",
-  "impressions": 67,
+  "impressions": 78,
   "clicks": 1,
-  "spend": 4.94,
-  "ctr": 1.492537,
-  "cpc": 4.94,
-  "cpm": 73.731343,
-  "reach": 61,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "spend": 5.43,
+  "ctr": 1.282051,
+  "cpc": 5.43,
+  "cpm": 69.615385,
+  "reach": 68,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253719168060229",
@@ -10314,20 +10151,20 @@
   "campaign_id": "120253031041620229",
   "campaign_name": "#1 MULTI_ASC_TOF_Broad_Hard Excl (100% COLD \u00b7 never seen us)",
   "account_id": "act_2157906551266386",
-  "impressions": 7790,
-  "clicks": 187,
-  "spend": 245.78,
-  "ctr": 2.400513,
-  "cpc": 1.314332,
-  "cpm": 31.550706,
-  "reach": 6339,
+  "impressions": 9198,
+  "clicks": 208,
+  "spend": 290.21,
+  "ctr": 2.261361,
+  "cpc": 1.39524,
+  "cpm": 31.551424,
+  "reach": 7341,
   "conversions": 6,
   "conversion_value": 310.4,
   "purchase_conversions": 6,
   "purchase_conversion_value": 310.4,
-  "roas": 1.262918056798763,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "roas": 1.069570311153992,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253719168380229",
@@ -10337,15 +10174,15 @@
   "campaign_id": "120253031041620229",
   "campaign_name": "#1 MULTI_ASC_TOF_Broad_Hard Excl (100% COLD \u00b7 never seen us)",
   "account_id": "act_2157906551266386",
-  "impressions": 478,
+  "impressions": 511,
   "clicks": 9,
-  "spend": 10.05,
-  "ctr": 1.882845,
-  "cpc": 1.116667,
-  "cpm": 21.025105,
-  "reach": 403,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "spend": 10.74,
+  "ctr": 1.761252,
+  "cpc": 1.193333,
+  "cpm": 21.017613,
+  "reach": 422,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253719169800229",
@@ -10362,8 +10199,8 @@
   "cpc": 2.306667,
   "cpm": 37.917808,
   "reach": 1014,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253719185920229",
@@ -10380,8 +10217,8 @@
   "cpc": 2.391176,
   "cpm": 26.708279,
   "reach": 1326,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253732622680229",
@@ -10391,15 +10228,15 @@
   "campaign_id": "120253031041620229",
   "campaign_name": "#1 MULTI_ASC_TOF_Broad_Hard Excl (100% COLD \u00b7 never seen us)",
   "account_id": "act_2157906551266386",
-  "impressions": 565,
+  "impressions": 574,
   "clicks": 4,
-  "spend": 14.04,
-  "ctr": 0.707965,
-  "cpc": 3.51,
-  "cpm": 24.849558,
-  "reach": 439,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "spend": 14.24,
+  "ctr": 0.696864,
+  "cpc": 3.56,
+  "cpm": 24.808362,
+  "reach": 444,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253734380560229",
@@ -10409,15 +10246,15 @@
   "campaign_id": "120253031041620229",
   "campaign_name": "#1 MULTI_ASC_TOF_Broad_Hard Excl (100% COLD \u00b7 never seen us)",
   "account_id": "act_2157906551266386",
-  "impressions": 250,
+  "impressions": 252,
   "clicks": 9,
-  "spend": 17.19,
-  "ctr": 3.6,
-  "cpc": 1.91,
-  "cpm": 68.76,
-  "reach": 216,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "spend": 17.33,
+  "ctr": 3.571429,
+  "cpc": 1.925556,
+  "cpm": 68.769841,
+  "reach": 218,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253734756420229",
@@ -10434,8 +10271,8 @@
   "cpc": 1.472414,
   "cpm": 30.391459,
   "reach": 1185,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253734985900229",
@@ -10445,15 +10282,15 @@
   "campaign_id": "120253031041620229",
   "campaign_name": "#1 MULTI_ASC_TOF_Broad_Hard Excl (100% COLD \u00b7 never seen us)",
   "account_id": "act_2157906551266386",
-  "impressions": 514,
+  "impressions": 535,
   "clicks": 5,
-  "spend": 8.35,
-  "ctr": 0.972763,
-  "cpc": 1.67,
-  "cpm": 16.245136,
-  "reach": 430,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "spend": 9.17,
+  "ctr": 0.934579,
+  "cpc": 1.834,
+  "cpm": 17.140187,
+  "reach": 445,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253735000440229",
@@ -10470,8 +10307,8 @@
   "cpc": 2.875714,
   "cpm": 21.928105,
   "reach": 1292,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253735057930229",
@@ -10488,8 +10325,8 @@
   "cpc": 2.294444,
   "cpm": 23.6,
   "reach": 1264,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253735078350229",
@@ -10499,15 +10336,15 @@
   "campaign_id": "120253031041620229",
   "campaign_name": "#1 MULTI_ASC_TOF_Broad_Hard Excl (100% COLD \u00b7 never seen us)",
   "account_id": "act_2157906551266386",
-  "impressions": 838,
-  "clicks": 12,
-  "spend": 29.67,
-  "ctr": 1.431981,
-  "cpc": 2.4725,
-  "cpm": 35.405728,
-  "reach": 668,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 885,
+  "clicks": 14,
+  "spend": 31.73,
+  "ctr": 1.581921,
+  "cpc": 2.266429,
+  "cpm": 35.853107,
+  "reach": 706,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253735431230229",
@@ -10529,8 +10366,8 @@
   "purchase_conversions": 1,
   "purchase_conversion_value": 25.9,
   "roas": 0.18034955783023462,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253735466360229",
@@ -10547,8 +10384,8 @@
   "cpc": 1.682083,
   "cpm": 20.702564,
   "reach": 1524,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253748914420229",
@@ -10558,20 +10395,20 @@
   "campaign_id": "120253031041620229",
   "campaign_name": "#1 MULTI_ASC_TOF_Broad_Hard Excl (100% COLD \u00b7 never seen us)",
   "account_id": "act_2157906551266386",
-  "impressions": 1850,
+  "impressions": 1887,
   "clicks": 15,
-  "spend": 29.25,
-  "ctr": 0.810811,
-  "cpc": 1.95,
-  "cpm": 15.810811,
-  "reach": 1432,
+  "spend": 30.21,
+  "ctr": 0.794913,
+  "cpc": 2.014,
+  "cpm": 16.009539,
+  "reach": 1450,
   "conversions": 1,
   "conversion_value": 54.95,
   "purchase_conversions": 1,
   "purchase_conversion_value": 54.95,
-  "roas": 1.8786324786324786,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "roas": 1.8189341277722608,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253749065720229",
@@ -10581,20 +10418,20 @@
   "campaign_id": "120253031041620229",
   "campaign_name": "#1 MULTI_ASC_TOF_Broad_Hard Excl (100% COLD \u00b7 never seen us)",
   "account_id": "act_2157906551266386",
-  "impressions": 2197,
-  "clicks": 56,
-  "spend": 145.49,
-  "ctr": 2.54893,
-  "cpc": 2.598036,
-  "cpm": 66.222121,
-  "reach": 1865,
+  "impressions": 2460,
+  "clicks": 59,
+  "spend": 161.16,
+  "ctr": 2.398374,
+  "cpc": 2.731525,
+  "cpm": 65.512195,
+  "reach": 2068,
   "conversions": 2,
   "conversion_value": 67.75,
   "purchase_conversions": 2,
   "purchase_conversion_value": 67.75,
-  "roas": 0.4656677434875249,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "roas": 0.4203896748572847,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253750764900229",
@@ -10611,8 +10448,8 @@
   "cpc": 3.03,
   "cpm": 25.340502,
   "reach": 1432,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253751868320229",
@@ -10629,8 +10466,8 @@
   "cpc": 1.786154,
   "cpm": 60.311688,
   "reach": 334,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253751891350229",
@@ -10640,20 +10477,20 @@
   "campaign_id": "120253031041620229",
   "campaign_name": "#1 MULTI_ASC_TOF_Broad_Hard Excl (100% COLD \u00b7 never seen us)",
   "account_id": "act_2157906551266386",
-  "impressions": 6222,
-  "clicks": 143,
-  "spend": 228.8,
-  "ctr": 2.298296,
-  "cpc": 1.6,
-  "cpm": 36.772742,
-  "reach": 5288,
+  "impressions": 6874,
+  "clicks": 152,
+  "spend": 250.69,
+  "ctr": 2.211231,
+  "cpc": 1.649276,
+  "cpm": 36.469305,
+  "reach": 5760,
   "conversions": 2,
   "conversion_value": 122.75,
   "purchase_conversions": 2,
   "purchase_conversion_value": 122.75,
-  "roas": 0.5364947552447552,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "roas": 0.48964856994694644,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253753106720229",
@@ -10663,15 +10500,15 @@
   "campaign_id": "120253031041620229",
   "campaign_name": "#1 MULTI_ASC_TOF_Broad_Hard Excl (100% COLD \u00b7 never seen us)",
   "account_id": "act_2157906551266386",
-  "impressions": 434,
+  "impressions": 436,
   "clicks": 7,
-  "spend": 17.47,
-  "ctr": 1.612903,
-  "cpc": 2.495714,
-  "cpm": 40.253456,
+  "spend": 17.48,
+  "ctr": 1.605505,
+  "cpc": 2.497143,
+  "cpm": 40.091743,
   "reach": 375,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253753872660229",
@@ -10681,20 +10518,20 @@
   "campaign_id": "120253031041620229",
   "campaign_name": "#1 MULTI_ASC_TOF_Broad_Hard Excl (100% COLD \u00b7 never seen us)",
   "account_id": "act_2157906551266386",
-  "impressions": 2236,
+  "impressions": 2246,
   "clicks": 29,
-  "spend": 64.41,
-  "ctr": 1.296959,
-  "cpc": 2.221034,
-  "cpm": 28.805903,
-  "reach": 1963,
+  "spend": 64.82,
+  "ctr": 1.291184,
+  "cpc": 2.235172,
+  "cpm": 28.860196,
+  "reach": 1969,
   "conversions": 1,
   "conversion_value": 30.4,
   "purchase_conversions": 1,
   "purchase_conversion_value": 30.4,
-  "roas": 0.471976401179941,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "roas": 0.4689910521443999,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253766035100229",
@@ -10704,20 +10541,20 @@
   "campaign_id": "120252844219730229",
   "campaign_name": "#3 MULTI_NASC_MOF_All Mid_All Cust Excl",
   "account_id": "act_2157906551266386",
-  "impressions": 9499,
-  "clicks": 144,
-  "spend": 151.6,
-  "ctr": 1.515949,
-  "cpc": 1.052778,
-  "cpm": 15.959575,
-  "reach": 5679,
-  "conversions": 4,
-  "conversion_value": 238.85,
-  "purchase_conversions": 4,
-  "purchase_conversion_value": 238.85,
-  "roas": 1.575527704485488,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 10580,
+  "clicks": 160,
+  "spend": 170.75,
+  "ctr": 1.512287,
+  "cpc": 1.067188,
+  "cpm": 16.138941,
+  "reach": 6125,
+  "conversions": 5,
+  "conversion_value": 283.53,
+  "purchase_conversions": 5,
+  "purchase_conversion_value": 283.53,
+  "roas": 1.6604978038067348,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253766036010229",
@@ -10727,15 +10564,15 @@
   "campaign_id": "120252844219730229",
   "campaign_name": "#3 MULTI_NASC_MOF_All Mid_All Cust Excl",
   "account_id": "act_2157906551266386",
-  "impressions": 1993,
-  "clicks": 58,
-  "spend": 32.5,
-  "ctr": 2.910186,
-  "cpc": 0.560345,
-  "cpm": 16.307075,
-  "reach": 1418,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 2243,
+  "clicks": 66,
+  "spend": 38.3,
+  "ctr": 2.942488,
+  "cpc": 0.580303,
+  "cpm": 17.075346,
+  "reach": 1562,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253766923460229",
@@ -10745,15 +10582,15 @@
   "campaign_id": "120252844219730229",
   "campaign_name": "#3 MULTI_NASC_MOF_All Mid_All Cust Excl",
   "account_id": "act_2157906551266386",
-  "impressions": 1039,
+  "impressions": 1100,
   "clicks": 13,
-  "spend": 25.51,
-  "ctr": 1.251203,
-  "cpc": 1.962308,
-  "cpm": 24.552454,
-  "reach": 726,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "spend": 27.19,
+  "ctr": 1.181818,
+  "cpc": 2.091538,
+  "cpm": 24.718182,
+  "reach": 754,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253766972440229",
@@ -10770,8 +10607,8 @@
   "cpc": 0.5025,
   "cpm": 64.83871,
   "reach": 29,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253767143640229",
@@ -10781,15 +10618,15 @@
   "campaign_id": "120253031041620229",
   "campaign_name": "#1 MULTI_ASC_TOF_Broad_Hard Excl (100% COLD \u00b7 never seen us)",
   "account_id": "act_2157906551266386",
-  "impressions": 256,
+  "impressions": 259,
   "clicks": 2,
-  "spend": 4.95,
-  "ctr": 0.78125,
-  "cpc": 2.475,
-  "cpm": 19.335938,
+  "spend": 4.97,
+  "ctr": 0.772201,
+  "cpc": 2.485,
+  "cpm": 19.189189,
   "reach": 228,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253767385540229",
@@ -10806,8 +10643,8 @@
   "cpc": 0,
   "cpm": 44.567901,
   "reach": 72,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253767388160229",
@@ -10824,8 +10661,8 @@
   "cpc": 2.717241,
   "cpm": 40.892579,
   "reach": 1434,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253767388810229",
@@ -10842,8 +10679,8 @@
   "cpc": 3.5825,
   "cpm": 27.037736,
   "reach": 1288,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253785430670229",
@@ -10853,20 +10690,20 @@
   "campaign_id": "120252844219570229",
   "campaign_name": "#2 MULTI_ASC_TOM_Broad_All Cust Excl",
   "account_id": "act_2157906551266386",
-  "impressions": 15373,
-  "clicks": 214,
-  "spend": 225.94,
-  "ctr": 1.392051,
-  "cpc": 1.055794,
-  "cpm": 14.697196,
-  "reach": 5922,
-  "conversions": 3,
-  "conversion_value": 249.56,
-  "purchase_conversions": 3,
-  "purchase_conversion_value": 249.56,
-  "roas": 1.1045410285916615,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 17083,
+  "clicks": 237,
+  "spend": 259.02,
+  "ctr": 1.387344,
+  "cpc": 1.092911,
+  "cpm": 15.162442,
+  "reach": 6376,
+  "conversions": 7,
+  "conversion_value": 486.91,
+  "purchase_conversions": 7,
+  "purchase_conversion_value": 486.91,
+  "roas": 1.8798162304069186,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253785431850229",
@@ -10876,20 +10713,20 @@
   "campaign_id": "120252844219570229",
   "campaign_name": "#2 MULTI_ASC_TOM_Broad_All Cust Excl",
   "account_id": "act_2157906551266386",
-  "impressions": 2258,
-  "clicks": 66,
-  "spend": 40.21,
-  "ctr": 2.922941,
-  "cpc": 0.609242,
-  "cpm": 17.807795,
-  "reach": 1730,
-  "conversions": 3,
-  "conversion_value": 131.3,
-  "purchase_conversions": 3,
-  "purchase_conversion_value": 131.3,
-  "roas": 3.265356876398906,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 3796,
+  "clicks": 98,
+  "spend": 66.71,
+  "ctr": 2.581665,
+  "cpc": 0.680714,
+  "cpm": 17.573762,
+  "reach": 2848,
+  "conversions": 4,
+  "conversion_value": 192.29,
+  "purchase_conversions": 4,
+  "purchase_conversion_value": 192.29,
+  "roas": 2.882476390346275,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253785432990229",
@@ -10899,20 +10736,20 @@
   "campaign_id": "120252844219570229",
   "campaign_name": "#2 MULTI_ASC_TOM_Broad_All Cust Excl",
   "account_id": "act_2157906551266386",
-  "impressions": 7641,
-  "clicks": 184,
-  "spend": 196.38,
-  "ctr": 2.408062,
-  "cpc": 1.067283,
-  "cpm": 25.700825,
-  "reach": 5675,
+  "impressions": 8043,
+  "clicks": 198,
+  "spend": 210.22,
+  "ctr": 2.461768,
+  "cpc": 1.061717,
+  "cpm": 26.137014,
+  "reach": 5829,
   "conversions": 1,
   "conversion_value": 110.08,
   "purchase_conversions": 1,
   "purchase_conversion_value": 110.08,
-  "roas": 0.5605458804358896,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "roas": 0.5236418989629912,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253785433370229",
@@ -10922,15 +10759,15 @@
   "campaign_id": "120252844219570229",
   "campaign_name": "#2 MULTI_ASC_TOM_Broad_All Cust Excl",
   "account_id": "act_2157906551266386",
-  "impressions": 700,
-  "clicks": 12,
-  "spend": 20.78,
-  "ctr": 1.714286,
-  "cpc": 1.731667,
-  "cpm": 29.685714,
-  "reach": 337,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "impressions": 765,
+  "clicks": 13,
+  "spend": 23.52,
+  "ctr": 1.699346,
+  "cpc": 1.809231,
+  "cpm": 30.745098,
+  "reach": 362,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  },
  {
   "ad_id": "120253785434020229",
@@ -10940,19 +10777,42 @@
   "campaign_id": "120252844219570229",
   "campaign_name": "#2 MULTI_ASC_TOM_Broad_All Cust Excl",
   "account_id": "act_2157906551266386",
-  "impressions": 13472,
-  "clicks": 202,
-  "spend": 213.65,
-  "ctr": 1.499406,
-  "cpc": 1.057673,
-  "cpm": 15.858818,
-  "reach": 6420,
+  "impressions": 14228,
+  "clicks": 215,
+  "spend": 228.13,
+  "ctr": 1.511105,
+  "cpc": 1.06107,
+  "cpm": 16.033877,
+  "reach": 6641,
   "conversions": 5,
   "conversion_value": 149.95,
   "purchase_conversions": 5,
   "purchase_conversion_value": 149.95,
-  "roas": 0.7018488181605429,
-  "date_start": "2026-09-27",
-  "date_stop": "2026-12-25"
+  "roas": 0.6573006619033007,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
+ },
+ {
+  "ad_id": "120253871616390229",
+  "ad_name": "MOF_DEC26_FLORA_SALE_SantaBoxingDay_Video_V2 \u00b7 auto-start 26/12",
+  "adset_id": "120253871616320229",
+  "adset_name": "BOXING DAY 26 \u00b7 FLORA Santa \u00b7 FLORA page visitors 60d, never bought \u00b7 Sat 26/12 \u00b7 auto-start 26/12",
+  "campaign_id": "120253397687530229",
+  "campaign_name": "BOXING DAY 26 \u00b7 WARM, never bought \u00b7 Sat 26/12 (was BF #2 MOF)",
+  "account_id": "act_2157906551266386",
+  "impressions": 1179,
+  "clicks": 28,
+  "spend": 35.69,
+  "ctr": 2.374894,
+  "cpc": 1.274643,
+  "cpm": 30.271416,
+  "reach": 850,
+  "conversions": 3,
+  "conversion_value": 224.09,
+  "purchase_conversions": 3,
+  "purchase_conversion_value": 224.09,
+  "roas": 6.278789576912301,
+  "date_start": "2026-09-28",
+  "date_stop": "2026-12-26"
  }
 ]
