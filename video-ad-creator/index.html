@@ -1427,6 +1427,9 @@ async function doApprove(){
     return;
   }
 
+  var pass='';try{pass=localStorage.getItem('lac_push_pass')||'';}catch(e){}
+  if(!pass){pass=(prompt('Enter your Meta push passcode')||'').trim();if(!pass)return;}
+
   btn.textContent='⏳ Pushing to Meta…';btn.disabled=true;
 
   var pt=gv('pt-'+id),h1=gv('h1-'+id),desc=gv('desc-'+id);
@@ -1436,7 +1439,7 @@ async function doApprove(){
   try{
     var res=await fetch(SUPA_URL+'/functions/v1/push-to-meta',{
       method:'POST',
-      headers:{'apikey':SUPA_KEY,'Authorization':'Bearer '+SUPA_KEY,'Content-Type':'application/json'},
+      headers:{'apikey':SUPA_KEY,'Authorization':'Bearer '+SUPA_KEY,'Content-Type':'application/json','x-push-passcode':pass},
       body:JSON.stringify({
         creative_name:c.title||id,
         primary_text:pt,
@@ -1448,6 +1451,7 @@ async function doApprove(){
       })
     });
     var data=await res.json();
+    try{if(res.status===401)localStorage.removeItem('lac_push_pass');else if(res.status!==503)localStorage.setItem('lac_push_pass',pass);}catch(e){}
     if(!res.ok||data.error)throw new Error(data.error||'HTTP '+res.status);
     closeApp();
     cards[id].status='queued';
